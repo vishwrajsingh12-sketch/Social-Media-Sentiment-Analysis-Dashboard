@@ -1,0 +1,1501 @@
+id,platform,brand,text,sentiment,likes,retweets,date
+1,Facebook,Flipkart,Love the new features in the latest app update. So intuitive.,Positive,1828,142,2026-03-24
+2,Reddit,Zomato,Super impressed with the quick refund. Will shop again.,Positive,244,95,2026-03-07
+3,Instagram,Myntra,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,3436,225,2026-03-15
+4,Reddit,Apple,Received wrong item and now customer care is not picking up.,Negative,2276,159,2026-03-07
+5,Reddit,Netflix,Video quality drops every 5 minutes. Unwatchable experience.,Negative,2940,867,2026-03-12
+6,Reddit,Myntra,Paid for premium but still seeing ads. This is unacceptable.,Negative,1022,996,2026-03-30
+7,Facebook,BigBasket,Size chart is completely wrong. Returned the item immediately.,Negative,2962,591,2026-03-07
+8,Instagram,Swiggy,App update is smooth and the UI looks amazing now.,Positive,653,875,2026-03-08
+9,Reddit,Apple,Packaging was eco-friendly and the product was intact. Great job!,Positive,1332,379,2026-03-12
+10,Twitter,BigBasket,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,1401,546,2026-03-24
+11,Reddit,Swiggy,Worst delivery experience ever. Package arrived torn and dirty. #happy,Negative,4562,224,2026-03-22
+12,Twitter,Apple,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,3286,274,2026-03-03
+13,Reddit,Samsung,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,3758,146,2026-03-09
+14,Google Reviews,Myntra,Discount coupon worked perfectly. Got 40% off. Amazing deal.,Positive,2152,764,2026-03-19
+15,Instagram,Amazon,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,4174,505,2026-03-03
+16,Instagram,Samsung,Had the best experience at this restaurant. Will definitely visit again!,Positive,4885,65,2026-03-13
+17,Facebook,Myntra,Size chart is completely wrong. Returned the item immediately.,Negative,94,696,2026-03-24
+18,Facebook,Netflix,Love the new features in the latest app update. So intuitive.,Positive,2404,445,2026-03-06
+19,Facebook,Myntra,Received an email about a new product launch.,Neutral,1463,519,2026-03-30
+20,Google Reviews,BigBasket,Super impressed with the quick refund. Will shop again.,Positive,1629,156,2026-03-12
+21,Facebook,Uber Eats,Great sound quality on these earphones. Best buy of the year.,Positive,159,114,2026-03-30
+22,Twitter,Flipkart,Chatbot is completely useless and never connects to a human agent.,Negative,4647,969,2026-03-03
+23,Google Reviews,Amazon,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,1051,675,2026-03-16
+24,Google Reviews,BigBasket,The delivery partner called to confirm the address. #happy,Neutral,3466,987,2026-03-07
+25,Facebook,Samsung,Received a confirmation SMS for my booking.,Neutral,3059,448,2026-03-29
+26,Instagram,Flipkart,Order tracking shows the package is in transit.,Neutral,524,346,2026-03-01
+27,Instagram,Zomato,The delivery partner called to confirm the address.,Neutral,581,724,2026-03-21
+28,Twitter,Apple,Customer support was very helpful and patient. 5 stars!,Positive,580,526,2026-03-08
+29,Google Reviews,Amazon,Received wrong item and now customer care is not picking up.,Negative,4677,590,2026-03-16
+30,Instagram,Netflix,Worst delivery experience ever. Package arrived torn and dirty.,Negative,794,674,2026-03-14
+31,Reddit,Zomato,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,806,62,2026-03-13
+32,Instagram,Flipkart,Video quality drops every 5 minutes. Unwatchable experience.,Negative,4393,459,2026-03-05
+33,Reddit,Flipkart,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,617,453,2026-03-26
+34,Google Reviews,Zomato,The delivery partner called to confirm the address.,Neutral,764,948,2026-03-25
+35,Reddit,Uber Eats,The phone battery drains within 3 hours. Total waste of money. #happy,Negative,1751,885,2026-03-13
+36,Twitter,Samsung,Customer support was very helpful and patient. 5 stars! #happy,Positive,2172,948,2026-03-26
+37,Google Reviews,Uber Eats,Received an email about a new product launch. #feedback,Neutral,1268,194,2026-03-10
+38,Google Reviews,Zomato,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,2569,58,2026-03-02
+39,Google Reviews,Amazon,The help center page loaded with a list of FAQs.,Neutral,465,983,2026-03-17
+40,Google Reviews,Netflix,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,1926,413,2026-03-04
+41,Google Reviews,Zomato,Notification says my cashback will be credited in 2 days.,Neutral,671,429,2026-03-22
+42,Instagram,Apple,The help center page loaded with a list of FAQs. #feedback,Neutral,1955,271,2026-03-13
+43,Facebook,Netflix,Best pizza I've ever had. Ordered again the same evening. #feedback,Positive,76,469,2026-03-20
+44,Google Reviews,Flipkart,Notification says my cashback will be credited in 2 days.,Neutral,4144,271,2026-03-05
+45,Facebook,Swiggy,The refund was not credited even after 15 days. Chasing support.,Negative,1292,448,2026-03-27
+46,Google Reviews,Zomato,Received a confirmation SMS for my booking.,Neutral,4543,306,2026-03-30
+47,Twitter,Netflix,Super impressed with the quick refund. Will shop again. #happy,Positive,4532,159,2026-03-09
+48,Facebook,Flipkart,Food was absolutely stale. Had food poisoning after eating this.,Negative,2162,517,2026-03-16
+49,Reddit,Swiggy,App crashes every time I try to checkout. Fix your bugs!,Negative,361,3,2026-03-11
+50,Reddit,Myntra,Best pizza I've ever had. Ordered again the same evening.,Positive,3503,574,2026-03-01
+51,Instagram,Myntra,Love the new features in the latest app update. So intuitive.,Positive,295,854,2026-03-12
+52,Instagram,Zomato,The help center page loaded with a list of FAQs. #happy,Neutral,2525,373,2026-03-29
+53,Instagram,Netflix,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2897,798,2026-03-18
+54,Instagram,Amazon,Received the Amazon package. Will open it later.,Neutral,3377,25,2026-03-06
+55,Instagram,Swiggy,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1304,806,2026-03-23
+56,Reddit,Flipkart,Super impressed with the quick refund. Will shop again.,Positive,1634,836,2026-03-30
+57,Instagram,Flipkart,Received an email about a new product launch. #feedback,Neutral,193,675,2026-03-07
+58,Twitter,Swiggy,Just renewed my Netflix subscription for another month. #feedback,Neutral,2876,656,2026-03-17
+59,Twitter,Swiggy,Just renewed my Netflix subscription for another month.,Neutral,1462,594,2026-03-31
+60,Google Reviews,Samsung,Paid for premium but still seeing ads. This is unacceptable.,Negative,2831,746,2026-03-26
+61,Google Reviews,Netflix,Driver couldn't find my location despite sharing live location.,Negative,3155,921,2026-03-19
+62,Reddit,Zomato,The live streaming feature is buttery smooth. 10/10 experience.,Positive,4259,947,2026-03-26
+63,Reddit,Netflix,Checked the price comparison across multiple platforms. #happy,Neutral,2704,638,2026-03-11
+64,Facebook,Samsung,Delivery boy was very polite and on time. Appreciate it.,Positive,2672,412,2026-03-23
+65,Reddit,Samsung,Three-day delivery turned into three weeks. No updates at all.,Negative,1425,630,2026-03-19
+66,Twitter,Swiggy,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,2350,215,2026-03-14
+67,Reddit,Uber Eats,The help center page loaded with a list of FAQs. #feedback,Neutral,1750,523,2026-03-16
+68,Google Reviews,BigBasket,The customer care team was empathetic and resolved my issue fast. #disappointed,Positive,2745,95,2026-03-27
+69,Instagram,Amazon,The phone battery drains within 3 hours. Total waste of money.,Negative,200,47,2026-03-08
+70,Reddit,BigBasket,Got a notification about a flash sale starting tomorrow. #disappointed,Neutral,1592,735,2026-03-23
+71,Instagram,Amazon,This app is the biggest scam. Taking money without delivering service.,Negative,45,914,2026-03-25
+72,Instagram,Myntra,Super impressed with the quick refund. Will shop again.,Positive,3805,51,2026-03-18
+73,Instagram,Uber Eats,Worst delivery experience ever. Package arrived torn and dirty. #disappointed,Negative,4351,572,2026-03-20
+74,Google Reviews,Samsung,Driver couldn't find my location despite sharing live location.,Negative,4488,456,2026-03-29
+75,Facebook,Flipkart,Great sound quality on these earphones. Best buy of the year!,Positive,2271,784,2026-03-25
+76,Instagram,Swiggy,Order tracking shows the package is in transit.,Neutral,3603,79,2026-03-23
+77,Facebook,Apple,Food was absolutely stale. Had food poisoning after eating this. #happy,Negative,4424,82,2026-03-05
+78,Instagram,Flipkart,Really happy with my purchase. Exactly as described online. #happy,Positive,526,424,2026-03-14
+79,Twitter,Flipkart,Subscription auto-renewed without any reminder. Scam behavior.,Negative,3441,398,2026-03-29
+80,Reddit,Uber Eats,The help center page loaded with a list of FAQs.,Neutral,48,965,2026-03-12
+81,Google Reviews,Myntra,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,4941,919,2026-03-08
+82,Reddit,Uber Eats,The product page says it will be delivered by Friday. #happy,Neutral,237,398,2026-03-11
+83,Instagram,BigBasket,Just renewed my Netflix subscription for another month. #happy,Neutral,4375,27,2026-03-30
+84,Reddit,Amazon,Placed my Zomato order. Waiting for delivery.,Neutral,3782,186,2026-03-02
+85,Instagram,Uber Eats,Paid for premium but still seeing ads. This is unacceptable.,Negative,2677,345,2026-03-25
+86,Facebook,Netflix,Size chart is completely wrong. Returned the item immediately. #feedback,Negative,3852,19,2026-03-24
+87,Instagram,Netflix,Received a confirmation SMS for my booking. #disappointed,Neutral,329,772,2026-03-01
+88,Google Reviews,Amazon,Worst delivery experience ever. Package arrived torn and dirty.,Negative,1954,129,2026-03-16
+89,Facebook,Apple,Love the new features in the latest app update. So intuitive! #happy,Positive,1374,620,2026-03-20
+90,Twitter,BigBasket,Love the new features in the latest app update. So intuitive! #happy,Positive,210,951,2026-03-10
+91,Instagram,Netflix,Scrolling through my order history from last month.,Neutral,4850,707,2026-03-27
+92,Facebook,BigBasket,Worst delivery experience ever. Package arrived torn and dirty.,Negative,991,815,2026-03-19
+93,Reddit,Apple,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,564,518,2026-03-21
+94,Reddit,Netflix,Video quality drops every 5 minutes. Unwatchable experience. #disappointed,Negative,3551,983,2026-03-12
+95,Instagram,Myntra,Received an email about a new product launch. #happy,Neutral,2212,630,2026-03-26
+96,Reddit,BigBasket,Checked the price comparison across multiple platforms.,Neutral,2198,330,2026-03-28
+97,Reddit,Flipkart,Worst delivery experience ever. Package arrived torn and dirty. #disappointed,Negative,3806,583,2026-03-20
+98,Reddit,Apple,Size chart is completely wrong. Returned the item immediately.,Negative,1489,499,2026-03-07
+99,Facebook,BigBasket,Worst movie recommendation algorithm. Shows irrelevant content. #feedback,Negative,2263,569,2026-03-01
+100,Instagram,Samsung,Order tracking shows the package is in transit.,Neutral,4002,568,2026-03-25
+101,Reddit,Uber Eats,The phone battery drains within 3 hours. Total waste of money.,Negative,141,95,2026-03-10
+102,Instagram,Swiggy,Flipkart customer support is completely useless. Never buying again.,Negative,4764,377,2026-03-16
+103,Google Reviews,Apple,The delivery partner called to confirm the address. #feedback,Neutral,2882,719,2026-03-15
+104,Instagram,Netflix,Product is fake. The quality is terrible compared to what was shown. #feedback,Negative,1577,323,2026-03-04
+105,Instagram,Uber Eats,Checked the price comparison across multiple platforms.,Neutral,2265,741,2026-03-19
+106,Instagram,Swiggy,The app is asking for a software update.,Neutral,1863,369,2026-03-06
+107,Google Reviews,Amazon,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,2247,46,2026-03-02
+108,Instagram,Uber Eats,The delivery partner called to confirm the address.,Neutral,840,893,2026-03-01
+109,Reddit,Uber Eats,Scrolling through my order history from last month. #feedback,Neutral,2791,188,2026-03-31
+110,Twitter,Netflix,Had the best experience at this restaurant. Will definitely visit again! #feedback,Positive,3282,503,2026-03-03
+111,Instagram,BigBasket,Scrolling through my order history from last month.,Neutral,2489,87,2026-03-08
+112,Google Reviews,BigBasket,Delivery boy was very polite and on time. Appreciate it.,Positive,1848,794,2026-03-17
+113,Facebook,BigBasket,Size chart is completely wrong. Returned the item immediately.,Negative,3512,312,2026-03-19
+114,Instagram,Swiggy,Customer support was very helpful and patient. 5 stars!,Positive,665,160,2026-03-08
+115,Twitter,Samsung,Seamless checkout experience. Will recommend to all my friends.,Positive,3690,705,2026-03-20
+116,Instagram,Swiggy,Got a notification about a flash sale starting tomorrow.,Neutral,2316,719,2026-03-28
+117,Instagram,Swiggy,Received an email about a new product launch.,Neutral,4831,677,2026-03-26
+118,Google Reviews,Flipkart,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,1220,930,2026-03-09
+119,Instagram,Swiggy,The subscription plan is affordable and the content is top-notch.,Positive,4874,766,2026-03-27
+120,Twitter,Uber Eats,Notification says my cashback will be credited in 2 days. #feedback,Neutral,2491,716,2026-03-13
+121,Twitter,BigBasket,Product is fake. The quality is terrible compared to what was shown.,Negative,326,910,2026-03-14
+122,Twitter,Flipkart,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,4712,601,2026-03-31
+123,Twitter,Amazon,Amazon Prime delivery in just 1 day. Great experience as always.,Positive,3854,531,2026-03-21
+124,Google Reviews,Samsung,Just downloaded the latest update on my phone.,Neutral,4028,992,2026-03-03
+125,Facebook,Apple,Got a notification about a flash sale starting tomorrow. #feedback,Neutral,856,878,2026-03-06
+126,Reddit,Swiggy,Subscription auto-renewed without any reminder. Scam behavior.,Negative,3280,833,2026-03-25
+127,Twitter,Apple,The delivery partner called to confirm the address. #disappointed,Neutral,2067,331,2026-03-04
+128,Google Reviews,Uber Eats,Just renewed my Netflix subscription for another month.,Neutral,3385,55,2026-03-07
+129,Reddit,Uber Eats,Order tracking shows the package is in transit.,Neutral,422,208,2026-03-09
+130,Reddit,Uber Eats,The delivery partner called to confirm the address. #happy,Neutral,994,29,2026-03-21
+131,Google Reviews,Zomato,The phone battery drains within 3 hours. Total waste of money. #happy,Negative,4524,417,2026-03-03
+132,Twitter,Amazon,Flipkart customer support is completely useless. Never buying again. #disappointed,Negative,4082,955,2026-03-23
+133,Reddit,Uber Eats,Three-day delivery turned into three weeks. No updates at all. #feedback,Negative,1996,467,2026-03-18
+134,Google Reviews,Myntra,The subscription plan is affordable and the content is top-notch.,Positive,1118,884,2026-03-03
+135,Google Reviews,Swiggy,Received wrong item and now customer care is not picking up.,Negative,21,289,2026-03-24
+136,Reddit,Myntra,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,3967,353,2026-03-11
+137,Facebook,Flipkart,The delivery partner called to confirm the address.,Neutral,1956,585,2026-03-13
+138,Facebook,Uber Eats,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,3123,395,2026-03-22
+139,Instagram,Myntra,Really happy with my purchase. Exactly as described online.,Positive,4834,339,2026-03-28
+140,Google Reviews,Uber Eats,Packaging was eco-friendly and the product was intact. Great job!,Positive,125,739,2026-03-05
+141,Reddit,Swiggy,Received the Amazon package. Will open it later.,Neutral,2773,638,2026-03-23
+142,Google Reviews,Samsung,Placed my Zomato order. Waiting for delivery. #disappointed,Neutral,2594,641,2026-03-23
+143,Twitter,Flipkart,The product page says it will be delivered by Friday.,Neutral,2354,232,2026-03-24
+144,Twitter,Uber Eats,The movie recommendation on Netflix was spot on. Loved it!,Positive,1362,710,2026-03-10
+145,Twitter,Swiggy,Flipkart sale saved me so much money. Totally worth it! #disappointed,Positive,2936,383,2026-03-14
+146,Reddit,BigBasket,The subscription plan is affordable and the content is top-notch.,Positive,1475,174,2026-03-06
+147,Instagram,Uber Eats,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,4777,146,2026-03-08
+148,Facebook,Zomato,The restaurant menu had a lot of options to choose from. #feedback,Neutral,3811,922,2026-03-10
+149,Reddit,Apple,Received a confirmation SMS for my booking.,Neutral,4813,306,2026-03-21
+150,Facebook,Flipkart,Swiggy app is showing estimated 35 minutes delivery time. #feedback,Neutral,3151,873,2026-03-16
+151,Google Reviews,Apple,Super impressed with the quick refund. Will shop again. #happy,Positive,4708,302,2026-03-23
+152,Reddit,Swiggy,Three-day delivery turned into three weeks. No updates at all.,Negative,66,579,2026-03-28
+153,Instagram,BigBasket,Had the best experience at this restaurant. Will definitely visit again!,Positive,2886,224,2026-03-21
+154,Instagram,Netflix,The live streaming feature is buttery smooth. 10/10 experience.,Positive,322,316,2026-03-26
+155,Facebook,Amazon,Just downloaded the latest update on my phone.,Neutral,738,931,2026-03-10
+156,Instagram,Amazon,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,4418,897,2026-03-12
+157,Facebook,Uber Eats,The app is asking for a software update.,Neutral,2417,764,2026-03-28
+158,Twitter,Amazon,Video quality drops every 5 minutes. Unwatchable experience. #disappointed,Negative,1848,880,2026-03-22
+159,Reddit,Zomato,Placed my Zomato order. Waiting for delivery.,Neutral,2166,549,2026-03-04
+160,Facebook,BigBasket,Received an email about a new product launch.,Neutral,3121,842,2026-03-21
+161,Instagram,Uber Eats,Packaging was terrible. Product was broken on arrival.,Negative,205,634,2026-03-29
+162,Instagram,Netflix,Downloaded the receipt for my recent purchase.,Neutral,3803,931,2026-03-23
+163,Instagram,Zomato,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,304,311,2026-03-16
+164,Google Reviews,Amazon,Love the new features in the latest app update. So intuitive!,Positive,3183,464,2026-03-12
+165,Instagram,Samsung,Received a confirmation SMS for my booking.,Neutral,811,853,2026-03-16
+166,Facebook,Flipkart,Received the Amazon package. Will open it later.,Neutral,3632,455,2026-03-31
+167,Facebook,Myntra,The phone battery drains within 3 hours. Total waste of money.,Negative,2938,62,2026-03-13
+168,Reddit,Netflix,Received wrong item and now customer care is not picking up.,Negative,1737,657,2026-03-21
+169,Instagram,Amazon,Amazon Prime delivery in just 1 day! Great experience as always. #disappointed,Positive,4625,210,2026-03-03
+170,Instagram,Flipkart,The delivery partner called to confirm the address.,Neutral,2691,792,2026-03-05
+171,Instagram,Myntra,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,2053,817,2026-03-06
+172,Twitter,Apple,Love the new features in the latest app update. So intuitive!,Positive,1949,602,2026-03-11
+173,Twitter,Amazon,Amazon Prime delivery in just 1 day! Great experience as always. #happy,Positive,3448,538,2026-03-04
+174,Facebook,Myntra,App update is smooth and the UI looks amazing now.,Positive,4863,111,2026-03-15
+175,Twitter,Myntra,Saw an advertisement for a new show on Netflix.,Neutral,2470,469,2026-03-21
+176,Reddit,Samsung,Flipkart sale saved me so much money. Totally worth it! #disappointed,Positive,884,502,2026-03-23
+177,Facebook,BigBasket,Just downloaded the latest update on my phone.,Neutral,1215,67,2026-03-05
+178,Google Reviews,Myntra,Received wrong item and now customer care is not picking up. #feedback,Negative,2415,464,2026-03-17
+179,Twitter,Myntra,The app asked me to rate my recent experience.,Neutral,1761,440,2026-03-15
+180,Reddit,Samsung,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,3407,747,2026-03-04
+181,Facebook,Apple,Driver couldn't find my location despite sharing live location.,Negative,1250,703,2026-03-30
+182,Twitter,Netflix,Got a notification about a flash sale starting tomorrow.,Neutral,3537,98,2026-03-24
+183,Twitter,BigBasket,Packaging was terrible. Product was broken on arrival.,Negative,4600,575,2026-03-11
+184,Reddit,Zomato,Delivery boy was very polite and on time. Appreciate it.,Positive,2356,614,2026-03-10
+185,Google Reviews,Flipkart,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,1267,672,2026-03-16
+186,Google Reviews,Apple,Flipkart customer support is completely useless. Never buying again. #disappointed,Negative,941,780,2026-03-09
+187,Google Reviews,BigBasket,Scrolling through my order history from last month. #happy,Neutral,4560,26,2026-03-20
+188,Facebook,Swiggy,Product is fake. The quality is terrible compared to what was shown.,Negative,2783,359,2026-03-01
+189,Reddit,Netflix,Food was delicious and portions were generous. Worth every rupee.,Positive,1162,758,2026-03-21
+190,Google Reviews,Flipkart,Flipkart sale saved me so much money. Totally worth it.,Positive,3081,429,2026-03-15
+191,Facebook,Apple,Video quality drops every 5 minutes. Unwatchable experience. #happy,Negative,4649,610,2026-03-03
+192,Google Reviews,Zomato,Had the best experience at this restaurant. Will definitely visit again!,Positive,668,278,2026-03-15
+193,Reddit,Samsung,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,2237,220,2026-03-25
+194,Reddit,Netflix,Reading product reviews before making a decision. #disappointed,Neutral,2320,694,2026-03-22
+195,Instagram,Samsung,The product page says it will be delivered by Friday.,Neutral,4909,56,2026-03-01
+196,Instagram,Swiggy,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,2371,335,2026-03-04
+197,Reddit,Amazon,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,1058,389,2026-03-18
+198,Reddit,Zomato,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,3573,19,2026-03-15
+199,Reddit,BigBasket,Product quality exceeded my expectations. Highly recommended.,Positive,3313,726,2026-03-21
+200,Reddit,Zomato,Browsing through Flipkart for some deals.,Neutral,2660,175,2026-03-26
+201,Reddit,Netflix,Received an email about a new product launch.,Neutral,1993,446,2026-03-19
+202,Facebook,Apple,Just renewed my Netflix subscription for another month. #disappointed,Neutral,1815,341,2026-03-25
+203,Twitter,Myntra,The customer care team was empathetic and resolved my issue fast.,Positive,4177,198,2026-03-29
+204,Instagram,Flipkart,The refund was not credited even after 15 days. Chasing support.,Negative,842,149,2026-03-09
+205,Instagram,Netflix,Zomato order was 2 hours late and food arrived cold. Disgusting.,Negative,1451,974,2026-03-25
+206,Google Reviews,Uber Eats,Logged into the app to check my order history.,Neutral,4624,658,2026-03-21
+207,Reddit,Netflix,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,3841,452,2026-03-21
+208,Twitter,Apple,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,4156,75,2026-03-10
+209,Twitter,Apple,The restaurant menu had a lot of options to choose from.,Neutral,2351,78,2026-03-21
+210,Google Reviews,Myntra,The movie recommendation on Netflix was spot on. Loved it!,Positive,336,460,2026-03-30
+211,Google Reviews,Uber Eats,Scrolling through my order history from last month. #happy,Neutral,4107,154,2026-03-31
+212,Facebook,Netflix,Customer support was very helpful and patient. 5 stars!,Positive,4133,661,2026-03-06
+213,Reddit,Uber Eats,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,4293,535,2026-03-20
+214,Facebook,Samsung,Great sound quality on these earphones. Best buy of the year! #feedback,Positive,3348,793,2026-03-11
+215,Facebook,Netflix,Had the best experience at this restaurant. Will definitely visit again!,Positive,4570,694,2026-03-13
+216,Google Reviews,Amazon,Food was absolutely stale. Had food poisoning after eating this.,Negative,2730,83,2026-03-19
+217,Reddit,Amazon,The subscription plan is affordable and the content is top-notch. #feedback,Positive,4874,725,2026-03-31
+218,Reddit,Apple,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,1046,686,2026-03-23
+219,Reddit,Myntra,The app is asking for a software update.,Neutral,2964,18,2026-03-12
+220,Facebook,Uber Eats,The new update broke all my preferences. Terrible UX design.,Negative,1572,231,2026-03-05
+221,Twitter,Myntra,Really happy with my purchase. Exactly as described online. #disappointed,Positive,4421,855,2026-03-24
+222,Facebook,BigBasket,The app is asking for a software update.,Neutral,1073,611,2026-03-13
+223,Google Reviews,Amazon,Really happy with my purchase. Exactly as described online.,Positive,3585,44,2026-03-14
+224,Google Reviews,Swiggy,Chatbot is completely useless and never connects to a human agent. #happy,Negative,3677,239,2026-03-18
+225,Instagram,Apple,The phone battery drains within 3 hours. Total waste of money. #feedback,Negative,4672,451,2026-03-15
+226,Google Reviews,Samsung,Food was absolutely stale. Had food poisoning after eating this.,Negative,1327,836,2026-03-07
+227,Reddit,Apple,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,4542,956,2026-03-04
+228,Twitter,Amazon,Order tracking shows the package is in transit. #disappointed,Neutral,2234,460,2026-03-29
+229,Twitter,Flipkart,Reading product reviews before making a decision. #happy,Neutral,3695,905,2026-03-12
+230,Reddit,Myntra,Flipkart sale saved me so much money. Totally worth it!,Positive,3063,241,2026-03-13
+231,Twitter,Apple,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,811,859,2026-03-23
+232,Twitter,Swiggy,Subscription auto-renewed without any reminder. Scam behavior.,Negative,3870,712,2026-03-27
+233,Google Reviews,Zomato,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,649,19,2026-03-09
+234,Google Reviews,Myntra,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,3467,113,2026-03-25
+235,Twitter,Zomato,Food was absolutely stale. Had food poisoning after eating this. #happy,Negative,1953,429,2026-03-21
+236,Reddit,BigBasket,Received an email about a new product launch.,Neutral,4391,16,2026-03-21
+237,Instagram,Swiggy,Reading product reviews before making a decision.,Neutral,3516,1,2026-03-20
+238,Reddit,Amazon,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,701,536,2026-03-12
+239,Reddit,Zomato,App update is smooth and the UI looks amazing now. #disappointed,Positive,3169,382,2026-03-09
+240,Facebook,Flipkart,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,849,790,2026-03-19
+241,Facebook,Myntra,Subscription auto-renewed without any reminder. Scam behavior.,Negative,2773,833,2026-03-21
+242,Reddit,Amazon,Seamless checkout experience. Will recommend to all my friends.,Positive,1104,64,2026-03-23
+243,Instagram,Zomato,Received an email about a new product launch. #disappointed,Neutral,1634,907,2026-03-02
+244,Reddit,Myntra,Driver couldn't find my location despite sharing live location.,Negative,3878,259,2026-03-02
+245,Twitter,Apple,The live streaming feature is buttery smooth. 10/10 experience. #feedback,Positive,2238,127,2026-03-26
+246,Reddit,Samsung,Packaging was terrible. Product was broken on arrival.,Negative,2777,997,2026-03-06
+247,Google Reviews,Swiggy,Logged into the app to check my order history.,Neutral,676,744,2026-03-14
+248,Instagram,Myntra,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,2406,328,2026-03-04
+249,Facebook,Swiggy,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,3652,617,2026-03-23
+250,Reddit,Apple,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,3662,43,2026-03-24
+251,Twitter,Netflix,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,3327,372,2026-03-17
+252,Google Reviews,Uber Eats,Great sound quality on these earphones. Best buy of the year!,Positive,285,129,2026-03-03
+253,Reddit,BigBasket,The phone battery drains within 3 hours. Total waste of money. #feedback,Negative,265,619,2026-03-05
+254,Reddit,Netflix,Checked my order status. It says out for delivery. #feedback,Neutral,4701,140,2026-03-17
+255,Facebook,Flipkart,Chatbot is completely useless and never connects to a human agent.,Negative,929,26,2026-03-24
+256,Reddit,Myntra,Food was delicious and portions were generous. Worth every rupee.,Positive,964,268,2026-03-25
+257,Google Reviews,Swiggy,Paid for premium but still seeing ads. This is unacceptable.,Negative,4023,204,2026-03-04
+258,Instagram,Uber Eats,Discount coupon worked perfectly. Got 40% off. Amazing deal! #disappointed,Positive,719,829,2026-03-22
+259,Twitter,Myntra,Driver couldn't find my location despite sharing live location.,Negative,4441,297,2026-03-29
+260,Instagram,Apple,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,4167,229,2026-03-04
+261,Reddit,Zomato,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,2956,567,2026-03-19
+262,Instagram,BigBasket,Packaging was terrible. Product was broken on arrival.,Negative,706,67,2026-03-10
+263,Reddit,Samsung,Placed my Zomato order. Waiting for delivery.,Neutral,4709,75,2026-03-05
+264,Reddit,Myntra,Driver couldn't find my location despite sharing live location. #disappointed,Negative,2822,131,2026-03-29
+265,Reddit,Myntra,The delivery partner called to confirm the address.,Neutral,453,851,2026-03-04
+266,Instagram,Amazon,Order tracking shows the package is in transit. #happy,Neutral,2643,957,2026-03-23
+267,Facebook,Netflix,Flipkart customer support is completely useless. Never buying again.,Negative,2052,201,2026-03-21
+268,Facebook,BigBasket,The delivery partner called to confirm the address.,Neutral,4370,95,2026-03-17
+269,Google Reviews,BigBasket,The customer care team was empathetic and resolved my issue fast.,Positive,2765,862,2026-03-30
+270,Twitter,Zomato,Notification says my cashback will be credited in 2 days.,Neutral,4724,271,2026-03-21
+271,Twitter,Uber Eats,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,4469,296,2026-03-21
+272,Reddit,Swiggy,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,3715,74,2026-03-23
+273,Reddit,Uber Eats,Customer support was very helpful and patient. 5 stars! #happy,Positive,3804,208,2026-03-11
+274,Facebook,Apple,The subscription plan is affordable and the content is top-notch.,Positive,3266,133,2026-03-25
+275,Instagram,Uber Eats,Packaging was terrible. Product was broken on arrival. #disappointed,Negative,1003,273,2026-03-15
+276,Twitter,Swiggy,Worst delivery experience ever. Package arrived torn and dirty.,Negative,3146,884,2026-03-20
+277,Facebook,BigBasket,Browsing through Flipkart for some deals.,Neutral,2561,194,2026-03-25
+278,Reddit,Uber Eats,Great sound quality on these earphones. Best buy of the year.,Positive,2527,509,2026-03-01
+279,Reddit,Flipkart,The movie recommendation on Netflix was spot on. Loved it.,Positive,1762,597,2026-03-12
+280,Reddit,BigBasket,Had the best experience at this restaurant. Will definitely visit again! #disappointed,Positive,3855,292,2026-03-18
+281,Instagram,Swiggy,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #disappointed,Positive,2996,782,2026-03-13
+282,Twitter,BigBasket,Chatbot is completely useless and never connects to a human agent. #disappointed,Negative,4602,199,2026-03-12
+283,Reddit,Myntra,The delivery partner called to confirm the address.,Neutral,3689,782,2026-03-18
+284,Twitter,Samsung,Received wrong item and now customer care is not picking up.,Negative,3057,813,2026-03-11
+285,Instagram,BigBasket,Downloaded the receipt for my recent purchase.,Neutral,4170,411,2026-03-17
+286,Instagram,Apple,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,3880,531,2026-03-15
+287,Google Reviews,Apple,Really happy with my purchase. Exactly as described online. #happy,Positive,1331,402,2026-03-20
+288,Google Reviews,Myntra,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,4012,725,2026-03-19
+289,Facebook,Apple,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,897,426,2026-03-19
+290,Reddit,Swiggy,The new update broke all my preferences. Terrible UX design.,Negative,4738,591,2026-03-08
+291,Google Reviews,BigBasket,Had the best experience at this restaurant. Will definitely visit again!,Positive,3114,151,2026-03-27
+292,Twitter,Flipkart,Worst delivery experience ever. Package arrived torn and dirty.,Negative,155,451,2026-03-11
+293,Instagram,Samsung,Browsing through Flipkart for some deals. #happy,Neutral,4110,793,2026-03-20
+294,Instagram,Myntra,Got a notification about a flash sale starting tomorrow.,Neutral,1698,574,2026-03-11
+295,Instagram,Uber Eats,Customer support put me on hold for a few minutes.,Neutral,4367,350,2026-03-18
+296,Reddit,Flipkart,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,2019,285,2026-03-18
+297,Facebook,Flipkart,Prices are misleading. Hidden charges at checkout are ridiculous. #happy,Negative,4005,324,2026-03-16
+298,Twitter,BigBasket,The refund was not credited even after 15 days. Chasing support. #feedback,Negative,4449,388,2026-03-29
+299,Facebook,Zomato,Placed my Zomato order. Waiting for delivery.,Neutral,2356,978,2026-03-23
+300,Facebook,Uber Eats,"Ordered food at midnight, arrived hot and fresh. Zomato rocks! #feedback",Positive,1752,206,2026-03-27
+301,Facebook,Amazon,Checked the price comparison across multiple platforms.,Neutral,894,630,2026-03-24
+302,Google Reviews,Flipkart,The phone battery drains within 3 hours. Total waste of money.,Negative,1907,53,2026-03-04
+303,Reddit,Netflix,Received the Amazon package. Will open it later.,Neutral,1126,5,2026-03-31
+304,Reddit,Uber Eats,The delivery partner called to confirm the address. #happy,Neutral,1633,774,2026-03-31
+305,Twitter,Netflix,Food was absolutely stale. Had food poisoning after eating this. #feedback,Negative,4703,237,2026-03-18
+306,Instagram,Zomato,Swiggy support resolved my issue within minutes. Excellent service! #happy,Positive,3252,806,2026-03-16
+307,Twitter,Swiggy,Food was delicious and portions were generous. Worth every rupee.,Positive,4652,617,2026-03-04
+308,Google Reviews,Myntra,Subscription auto-renewed without any reminder. Scam behavior. #feedback,Negative,4046,910,2026-03-31
+309,Instagram,Netflix,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,2708,166,2026-03-24
+310,Instagram,Zomato,Received an email about a new product launch.,Neutral,2761,809,2026-03-10
+311,Google Reviews,Samsung,Notification says my cashback will be credited in 2 days.,Neutral,3503,527,2026-03-11
+312,Twitter,Amazon,The movie recommendation on Netflix was spot on. Loved it.,Positive,1151,488,2026-03-11
+313,Reddit,Flipkart,Worst delivery experience ever. Package arrived torn and dirty. #disappointed,Negative,3659,771,2026-03-09
+314,Google Reviews,Zomato,Subscription auto-renewed without any reminder. Scam behavior.,Negative,2142,669,2026-03-12
+315,Twitter,Uber Eats,The phone battery drains within 3 hours. Total waste of money.,Negative,2513,163,2026-03-13
+316,Twitter,Swiggy,Saw an advertisement for a new show on Netflix.,Neutral,3010,629,2026-03-08
+317,Instagram,Uber Eats,Flipkart customer support is completely useless. Never buying again. #happy,Negative,4962,382,2026-03-14
+318,Instagram,Flipkart,The delivery partner called to confirm the address.,Neutral,4880,894,2026-03-26
+319,Facebook,Netflix,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,4621,114,2026-03-02
+320,Google Reviews,Amazon,The delivery partner called to confirm the address.,Neutral,1347,335,2026-03-28
+321,Instagram,BigBasket,Order tracking shows the package is in transit.,Neutral,4004,93,2026-03-29
+322,Reddit,Amazon,Reading product reviews before making a decision.,Neutral,4204,425,2026-03-15
+323,Reddit,Swiggy,Notification says my cashback will be credited in 2 days.,Neutral,178,405,2026-03-09
+324,Twitter,Zomato,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,3470,352,2026-03-23
+325,Reddit,Zomato,App update is smooth and the UI looks amazing now.,Positive,2351,418,2026-03-06
+326,Reddit,Uber Eats,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,3092,384,2026-03-03
+327,Facebook,Netflix,Received a confirmation SMS for my booking.,Neutral,1462,550,2026-03-13
+328,Instagram,Zomato,The app is asking for a software update.,Neutral,186,305,2026-03-15
+329,Reddit,Flipkart,Received a confirmation SMS for my booking.,Neutral,2027,471,2026-03-12
+330,Twitter,Zomato,Really happy with my purchase. Exactly as described online.,Positive,3434,629,2026-03-25
+331,Twitter,Netflix,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,4865,34,2026-03-15
+332,Twitter,Samsung,Had the best experience at this restaurant. Will definitely visit again.,Positive,3595,239,2026-03-18
+333,Google Reviews,Swiggy,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,1918,835,2026-03-30
+334,Google Reviews,Apple,Scrolling through my order history from last month.,Neutral,1940,309,2026-03-29
+335,Facebook,Swiggy,The subscription plan is affordable and the content is top-notch. #happy,Positive,499,570,2026-03-31
+336,Reddit,Zomato,Seamless checkout experience. Will recommend to all my friends.,Positive,2821,964,2026-03-21
+337,Reddit,Samsung,Size chart is completely wrong. Returned the item immediately.,Negative,1222,307,2026-03-13
+338,Instagram,Swiggy,Food was delicious and portions were generous. Worth every rupee.,Positive,1182,825,2026-03-15
+339,Google Reviews,Myntra,Customer support was very helpful and patient. 5 stars!,Positive,1098,397,2026-03-08
+340,Twitter,Uber Eats,App crashes every time I try to checkout. Fix your bugs! #happy,Negative,3039,94,2026-03-18
+341,Reddit,BigBasket,The live streaming feature is buttery smooth. 10/10 experience. #disappointed,Positive,4939,40,2026-03-28
+342,Google Reviews,Flipkart,Product quality exceeded my expectations. Highly recommended.,Positive,3927,213,2026-03-28
+343,Instagram,Flipkart,Subscription auto-renewed without any reminder. Scam behavior.,Negative,961,764,2026-03-25
+344,Google Reviews,Flipkart,Customer support put me on hold for a few minutes.,Neutral,3249,937,2026-03-08
+345,Reddit,Uber Eats,The delivery partner called to confirm the address. #feedback,Neutral,4371,664,2026-03-12
+346,Google Reviews,Uber Eats,The new update broke all my preferences. Terrible UX design. #feedback,Negative,3817,100,2026-03-26
+347,Facebook,Apple,Got a notification about a flash sale starting tomorrow.,Neutral,3390,46,2026-03-19
+348,Facebook,Myntra,Flipkart customer support is completely useless. Never buying again.,Negative,4784,593,2026-03-24
+349,Instagram,Apple,Browsing through Flipkart for some deals.,Neutral,1884,388,2026-03-19
+350,Facebook,Swiggy,Worst delivery experience ever. Package arrived torn and dirty.,Negative,4002,989,2026-03-24
+351,Facebook,Amazon,The product page says it will be delivered by Friday.,Neutral,1146,737,2026-03-18
+352,Twitter,Myntra,The product page says it will be delivered by Friday.,Neutral,277,859,2026-03-28
+353,Reddit,Amazon,Product quality exceeded my expectations. Highly recommended!,Positive,1895,69,2026-03-23
+354,Google Reviews,Uber Eats,Really happy with my purchase. Exactly as described online.,Positive,3057,61,2026-03-20
+355,Twitter,Myntra,Customer support put me on hold for a few minutes.,Neutral,4519,421,2026-03-01
+356,Facebook,Zomato,Amazon Prime delivery in just 1 day. Great experience as always.,Positive,4114,832,2026-03-23
+357,Twitter,Myntra,The app asked me to rate my recent experience.,Neutral,1219,246,2026-03-07
+358,Facebook,Samsung,The app is asking for a software update. #feedback,Neutral,647,382,2026-03-31
+359,Instagram,Flipkart,Just renewed my Netflix subscription for another month.,Neutral,2457,700,2026-03-27
+360,Reddit,Samsung,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,3089,565,2026-03-16
+361,Instagram,Netflix,Customer support was very helpful and patient. 5 stars.,Positive,4094,865,2026-03-14
+362,Twitter,Flipkart,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1731,922,2026-03-28
+363,Twitter,Netflix,Notification says my cashback will be credited in 2 days.,Neutral,2296,920,2026-03-18
+364,Facebook,Zomato,Notification says my cashback will be credited in 2 days.,Neutral,1697,601,2026-03-05
+365,Instagram,BigBasket,Placed my Zomato order. Waiting for delivery. #disappointed,Neutral,1969,580,2026-03-27
+366,Instagram,Netflix,This app is the biggest scam. Taking money without delivering service. #feedback,Negative,4102,763,2026-03-12
+367,Instagram,Netflix,Had the best experience at this restaurant. Will definitely visit again! #disappointed,Positive,2790,619,2026-03-25
+368,Facebook,Uber Eats,Placed my Zomato order. Waiting for delivery.,Neutral,4019,233,2026-03-12
+369,Instagram,BigBasket,The delivery partner called to confirm the address.,Neutral,3113,87,2026-03-25
+370,Twitter,Netflix,Three-day delivery turned into three weeks. No updates at all.,Negative,2195,157,2026-03-13
+371,Facebook,Netflix,Really happy with my purchase. Exactly as described online.,Positive,749,5,2026-03-31
+372,Facebook,Netflix,The new update broke all my preferences. Terrible UX design.,Negative,1085,89,2026-03-06
+373,Google Reviews,Myntra,The app asked me to rate my recent experience.,Neutral,3342,105,2026-03-01
+374,Twitter,BigBasket,The movie recommendation on Netflix was spot on. Loved it.,Positive,4899,803,2026-03-11
+375,Reddit,Samsung,This app is the biggest scam. Taking money without delivering service. #disappointed,Negative,693,742,2026-03-29
+376,Google Reviews,Amazon,Downloaded the receipt for my recent purchase.,Neutral,3118,173,2026-03-05
+377,Reddit,Amazon,Product is fake. The quality is terrible compared to what was shown. #feedback,Negative,518,171,2026-03-14
+378,Reddit,Netflix,Received wrong item and now customer care is not picking up.,Negative,2958,257,2026-03-31
+379,Google Reviews,Flipkart,Worst delivery experience ever. Package arrived torn and dirty.,Negative,3750,109,2026-03-05
+380,Facebook,BigBasket,Prices are misleading. Hidden charges at checkout are ridiculous. #disappointed,Negative,3112,823,2026-03-28
+381,Reddit,BigBasket,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1115,307,2026-03-11
+382,Instagram,Samsung,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,2614,298,2026-03-24
+383,Reddit,Swiggy,The product page says it will be delivered by Friday. #happy,Neutral,3218,373,2026-03-04
+384,Google Reviews,Amazon,Notification says my cashback will be credited in 2 days.,Neutral,4506,27,2026-03-31
+385,Facebook,Netflix,The restaurant menu had a lot of options to choose from. #happy,Neutral,3351,689,2026-03-16
+386,Facebook,Amazon,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,3466,808,2026-03-13
+387,Reddit,BigBasket,Product quality exceeded my expectations. Highly recommended.,Positive,3283,547,2026-03-17
+388,Google Reviews,BigBasket,Browsing through Flipkart for some deals. #disappointed,Neutral,696,111,2026-03-25
+389,Google Reviews,Zomato,Worst delivery experience ever. Package arrived torn and dirty.,Negative,4613,660,2026-03-22
+390,Twitter,Zomato,Just renewed my Netflix subscription for another month. #feedback,Neutral,807,264,2026-03-08
+391,Facebook,Samsung,Reading product reviews before making a decision. #happy,Neutral,3793,790,2026-03-22
+392,Twitter,Uber Eats,Saw an advertisement for a new show on Netflix. #happy,Neutral,856,302,2026-03-14
+393,Instagram,Apple,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,2555,351,2026-03-15
+394,Reddit,Netflix,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,3589,739,2026-03-23
+395,Facebook,Zomato,Checked my order status. It says out for delivery.,Neutral,942,23,2026-03-28
+396,Instagram,Flipkart,Video quality drops every 5 minutes. Unwatchable experience.,Negative,4227,178,2026-03-18
+397,Reddit,Uber Eats,Great sound quality on these earphones. Best buy of the year.,Positive,1899,816,2026-03-13
+398,Reddit,Samsung,Food was delicious and portions were generous. Worth every rupee.,Positive,239,755,2026-03-20
+399,Reddit,Samsung,Zomato order was 2 hours late and food arrived cold. Disgusting.,Negative,36,721,2026-03-07
+400,Twitter,BigBasket,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,833,818,2026-03-28
+401,Facebook,Flipkart,Checked the price comparison across multiple platforms. #happy,Neutral,3748,116,2026-03-09
+402,Reddit,BigBasket,The product page says it will be delivered by Friday.,Neutral,3215,601,2026-03-04
+403,Google Reviews,Amazon,The refund was not credited even after 15 days. Chasing support. #feedback,Negative,2436,940,2026-03-20
+404,Twitter,Flipkart,"Ordered food at midnight, arrived hot and fresh. Zomato rocks! #happy",Positive,2501,119,2026-03-06
+405,Reddit,Samsung,Packaging was terrible. Product was broken on arrival.,Negative,4885,141,2026-03-19
+406,Reddit,Myntra,This app is the biggest scam. Taking money without delivering service.,Negative,1419,568,2026-03-06
+407,Instagram,Apple,The product page says it will be delivered by Friday.,Neutral,3694,634,2026-03-02
+408,Instagram,Flipkart,Worst movie recommendation algorithm. Shows irrelevant content. #disappointed,Negative,3145,986,2026-03-18
+409,Reddit,Samsung,Saw an advertisement for a new show on Netflix.,Neutral,3636,500,2026-03-06
+410,Facebook,Zomato,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,2251,230,2026-03-18
+411,Google Reviews,Uber Eats,Food was absolutely stale. Had food poisoning after eating this. #happy,Negative,4503,523,2026-03-04
+412,Google Reviews,Apple,Scrolling through my order history from last month. #disappointed,Neutral,4440,842,2026-03-25
+413,Instagram,Samsung,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,838,753,2026-03-27
+414,Reddit,Swiggy,Worst delivery experience ever. Package arrived torn and dirty.,Negative,2855,882,2026-03-27
+415,Instagram,Flipkart,The movie recommendation on Netflix was spot on. Loved it!,Positive,4816,705,2026-03-12
+416,Instagram,Flipkart,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,1695,824,2026-03-02
+417,Facebook,BigBasket,Notification says my cashback will be credited in 2 days.,Neutral,4413,172,2026-03-11
+418,Facebook,Myntra,Three-day delivery turned into three weeks. No updates at all.,Negative,780,138,2026-03-31
+419,Instagram,Amazon,Received the Amazon package. Will open it later. #disappointed,Neutral,2045,149,2026-03-23
+420,Reddit,Uber Eats,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,1164,591,2026-03-21
+421,Reddit,Netflix,Product is fake. The quality is terrible compared to what was shown.,Negative,762,412,2026-03-17
+422,Reddit,Apple,Received wrong item and now customer care is not picking up. #feedback,Negative,4767,2,2026-03-28
+423,Facebook,Netflix,The movie recommendation on Netflix was spot on. Loved it.,Positive,4378,407,2026-03-07
+424,Facebook,Apple,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,2323,345,2026-03-18
+425,Reddit,Apple,Scrolling through my order history from last month.,Neutral,396,47,2026-03-04
+426,Instagram,Uber Eats,Received an email about a new product launch.,Neutral,3739,0,2026-03-31
+427,Instagram,Swiggy,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,1302,895,2026-03-30
+428,Facebook,Swiggy,Received wrong item and now customer care is not picking up.,Negative,675,380,2026-03-22
+429,Facebook,Flipkart,The customer care team was empathetic and resolved my issue fast. #disappointed,Positive,3516,671,2026-03-03
+430,Reddit,Netflix,Packaging was eco-friendly and the product was intact. Great job!,Positive,1087,607,2026-03-08
+431,Twitter,Apple,Order tracking shows the package is in transit.,Neutral,987,880,2026-03-14
+432,Instagram,Samsung,Best pizza I've ever had. Ordered again the same evening.,Positive,731,748,2026-03-26
+433,Facebook,Swiggy,Super impressed with the quick refund. Will shop again. #disappointed,Positive,1123,391,2026-03-25
+434,Google Reviews,BigBasket,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,69,624,2026-03-21
+435,Instagram,Amazon,The customer care team was empathetic and resolved my issue fast.,Positive,3372,630,2026-03-22
+436,Twitter,Amazon,Just downloaded the latest update on my phone.,Neutral,1008,603,2026-03-24
+437,Facebook,Amazon,This app is the biggest scam. Taking money without delivering service. #feedback,Negative,2029,283,2026-03-21
+438,Google Reviews,BigBasket,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,4977,291,2026-03-25
+439,Google Reviews,BigBasket,Flipkart sale saved me so much money. Totally worth it!,Positive,4174,193,2026-03-24
+440,Twitter,Flipkart,Placed my Zomato order. Waiting for delivery.,Neutral,4054,395,2026-03-04
+441,Google Reviews,Netflix,The phone battery drains within 3 hours. Total waste of money.,Negative,4327,910,2026-03-01
+442,Reddit,BigBasket,Chatbot is completely useless and never connects to a human agent.,Negative,3447,374,2026-03-18
+443,Twitter,BigBasket,Seamless checkout experience. Will recommend to all my friends.,Positive,553,14,2026-03-09
+444,Reddit,Myntra,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,2346,643,2026-03-23
+445,Reddit,Netflix,Saw an advertisement for a new show on Netflix.,Neutral,4395,550,2026-03-20
+446,Facebook,Netflix,Really happy with my purchase. Exactly as described online.,Positive,4188,943,2026-03-07
+447,Google Reviews,Netflix,Really happy with my purchase. Exactly as described online. #feedback,Positive,2540,715,2026-03-14
+448,Twitter,Samsung,The phone battery drains within 3 hours. Total waste of money.,Negative,950,464,2026-03-20
+449,Instagram,Netflix,Customer support was very helpful and patient. 5 stars.,Positive,103,724,2026-03-05
+450,Facebook,Myntra,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #happy,Positive,4237,801,2026-03-27
+451,Instagram,Swiggy,Paid for premium but still seeing ads. This is unacceptable. #happy,Negative,967,789,2026-03-29
+452,Facebook,Myntra,Flipkart sale saved me so much money. Totally worth it! #feedback,Positive,523,269,2026-03-23
+453,Reddit,Myntra,Scrolling through my order history from last month. #disappointed,Neutral,2950,56,2026-03-16
+454,Instagram,Swiggy,Notification says my cashback will be credited in 2 days. #happy,Neutral,842,915,2026-03-19
+455,Google Reviews,Zomato,Love the new features in the latest app update. So intuitive.,Positive,360,879,2026-03-28
+456,Reddit,Apple,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,3137,942,2026-03-05
+457,Reddit,Flipkart,Seamless checkout experience. Will recommend to all my friends.,Positive,2636,254,2026-03-14
+458,Google Reviews,Apple,Driver couldn't find my location despite sharing live location.,Negative,978,514,2026-03-22
+459,Google Reviews,Zomato,Had the best experience at this restaurant. Will definitely visit again!,Positive,3284,70,2026-03-29
+460,Facebook,Netflix,The restaurant menu had a lot of options to choose from. #feedback,Neutral,4530,467,2026-03-01
+461,Google Reviews,Swiggy,Packaging was terrible. Product was broken on arrival. #happy,Negative,1987,475,2026-03-12
+462,Google Reviews,Flipkart,Logged into the app to check my order history.,Neutral,1233,6,2026-03-30
+463,Google Reviews,Apple,Received the Amazon package. Will open it later.,Neutral,78,973,2026-03-11
+464,Facebook,Netflix,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,1680,542,2026-03-08
+465,Instagram,Swiggy,Browsing through Flipkart for some deals.,Neutral,762,44,2026-03-30
+466,Facebook,Uber Eats,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,695,594,2026-03-04
+467,Reddit,Netflix,Saw an advertisement for a new show on Netflix.,Neutral,4848,581,2026-03-02
+468,Facebook,Swiggy,The app asked me to rate my recent experience.,Neutral,2580,948,2026-03-26
+469,Reddit,Swiggy,Placed my Zomato order. Waiting for delivery. #feedback,Neutral,1913,76,2026-03-31
+470,Twitter,Amazon,Zomato order was 2 hours late and food arrived cold. Disgusting.,Negative,865,168,2026-03-15
+471,Twitter,Myntra,The restaurant menu had a lot of options to choose from. #feedback,Neutral,2935,987,2026-03-25
+472,Reddit,Swiggy,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,982,92,2026-03-06
+473,Facebook,Amazon,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,747,728,2026-03-08
+474,Twitter,Swiggy,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,2131,839,2026-03-06
+475,Google Reviews,Myntra,Flipkart sale saved me so much money. Totally worth it!,Positive,2046,96,2026-03-15
+476,Twitter,Zomato,Super impressed with the quick refund. Will shop again.,Positive,1820,133,2026-03-07
+477,Twitter,BigBasket,Just renewed my Netflix subscription for another month.,Neutral,4801,265,2026-03-30
+478,Instagram,Uber Eats,Product quality exceeded my expectations. Highly recommended!,Positive,1055,94,2026-03-29
+479,Reddit,Zomato,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1376,946,2026-03-19
+480,Twitter,Samsung,The app asked me to rate my recent experience.,Neutral,3495,176,2026-03-12
+481,Facebook,Uber Eats,Amazon delivered a damaged product. Refund process is a nightmare. #happy,Negative,1217,35,2026-03-20
+482,Reddit,Myntra,Worst delivery experience ever. Package arrived torn and dirty. #feedback,Negative,3924,62,2026-03-03
+483,Reddit,Flipkart,Received wrong item and now customer care is not picking up.,Negative,4307,255,2026-03-21
+484,Facebook,Uber Eats,Received a confirmation SMS for my booking. #disappointed,Neutral,4460,800,2026-03-16
+485,Facebook,Amazon,The refund was not credited even after 15 days. Chasing support. #feedback,Negative,213,326,2026-03-20
+486,Twitter,Uber Eats,Flipkart customer support is completely useless. Never buying again. #disappointed,Negative,4337,366,2026-03-25
+487,Twitter,Flipkart,The help center page loaded with a list of FAQs.,Neutral,1975,272,2026-03-18
+488,Reddit,Apple,Customer support was very helpful and patient. 5 stars.,Positive,1423,180,2026-03-08
+489,Twitter,Apple,Driver couldn't find my location despite sharing live location.,Negative,4650,577,2026-03-05
+490,Google Reviews,Swiggy,Notification says my cashback will be credited in 2 days. #happy,Neutral,1438,502,2026-03-02
+491,Google Reviews,Flipkart,The movie recommendation on Netflix was spot on. Loved it!,Positive,163,539,2026-03-16
+492,Instagram,Amazon,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,2791,734,2026-03-06
+493,Instagram,BigBasket,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,1160,792,2026-03-04
+494,Facebook,Samsung,The app is asking for a software update.,Neutral,4800,103,2026-03-11
+495,Instagram,Samsung,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,3991,664,2026-03-11
+496,Google Reviews,Amazon,Seamless checkout experience. Will recommend to all my friends.,Positive,3099,314,2026-03-24
+497,Twitter,BigBasket,Three-day delivery turned into three weeks. No updates at all.,Negative,3207,871,2026-03-25
+498,Google Reviews,Apple,Notification says my cashback will be credited in 2 days.,Neutral,1809,654,2026-03-19
+499,Facebook,Netflix,Super impressed with the quick refund. Will shop again.,Positive,1949,355,2026-03-11
+500,Facebook,Uber Eats,The customer care team was empathetic and resolved my issue fast.,Positive,93,271,2026-03-07
+501,Facebook,Netflix,Worst delivery experience ever. Package arrived torn and dirty. #disappointed,Negative,10,49,2026-03-13
+502,Reddit,Uber Eats,Just downloaded the latest update on my phone.,Neutral,3102,359,2026-03-18
+503,Google Reviews,Flipkart,Size chart is completely wrong. Returned the item immediately. #disappointed,Negative,1332,462,2026-03-03
+504,Facebook,Swiggy,Swiggy support resolved my issue within minutes. Excellent service!,Positive,857,75,2026-03-11
+505,Twitter,Myntra,The customer care team was empathetic and resolved my issue fast.,Positive,762,346,2026-03-20
+506,Instagram,BigBasket,Customer support put me on hold for a few minutes. #disappointed,Neutral,3556,160,2026-03-02
+507,Instagram,Samsung,Packaging was eco-friendly and the product was intact. Great job!,Positive,4539,739,2026-03-30
+508,Facebook,Swiggy,Received a confirmation SMS for my booking.,Neutral,1945,98,2026-03-02
+509,Twitter,Apple,Placed my Zomato order. Waiting for delivery.,Neutral,31,437,2026-03-03
+510,Twitter,Zomato,Three-day delivery turned into three weeks. No updates at all.,Negative,1695,174,2026-03-21
+511,Twitter,Swiggy,Three-day delivery turned into three weeks. No updates at all. #disappointed,Negative,3256,482,2026-03-16
+512,Google Reviews,Samsung,Paid for premium but still seeing ads. This is unacceptable.,Negative,1514,379,2026-03-29
+513,Reddit,Zomato,Size chart is completely wrong. Returned the item immediately.,Negative,2156,450,2026-03-15
+514,Google Reviews,Zomato,Paid for premium but still seeing ads. This is unacceptable. #happy,Negative,1238,770,2026-03-23
+515,Facebook,Myntra,Packaging was eco-friendly and the product was intact. Great job.,Positive,3391,994,2026-03-25
+516,Google Reviews,Samsung,Swiggy cancelled my order without notice. Wasted my dinner plans. #disappointed,Negative,4386,703,2026-03-28
+517,Facebook,Netflix,Got a notification about a flash sale starting tomorrow. #happy,Neutral,3234,924,2026-03-28
+518,Reddit,Amazon,Swiggy support resolved my issue within minutes. Excellent service!,Positive,1369,995,2026-03-07
+519,Reddit,Netflix,The live streaming feature is buttery smooth. 10/10 experience.,Positive,3566,206,2026-03-27
+520,Twitter,Netflix,The subscription plan is affordable and the content is top-notch. #feedback,Positive,3179,569,2026-03-13
+521,Google Reviews,Uber Eats,The delivery partner called to confirm the address. #feedback,Neutral,101,805,2026-03-23
+522,Reddit,Amazon,Order tracking shows the package is in transit.,Neutral,1214,580,2026-03-19
+523,Google Reviews,Netflix,The help center page loaded with a list of FAQs.,Neutral,2343,888,2026-03-18
+524,Reddit,Uber Eats,The refund was not credited even after 15 days. Chasing support.,Negative,4686,623,2026-03-16
+525,Reddit,Amazon,Swiggy support resolved my issue within minutes. Excellent service! #happy,Positive,4986,697,2026-03-23
+526,Facebook,Flipkart,Just renewed my Netflix subscription for another month. #disappointed,Neutral,403,763,2026-03-16
+527,Facebook,Swiggy,Product is fake. The quality is terrible compared to what was shown.,Negative,2547,287,2026-03-27
+528,Instagram,Swiggy,The product page says it will be delivered by Friday.,Neutral,3629,792,2026-03-27
+529,Reddit,BigBasket,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,731,192,2026-03-15
+530,Reddit,Myntra,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,3063,840,2026-03-02
+531,Facebook,Myntra,Reading product reviews before making a decision.,Neutral,3304,138,2026-03-25
+532,Instagram,Flipkart,The app is asking for a software update.,Neutral,472,255,2026-03-02
+533,Instagram,Swiggy,Received an email about a new product launch. #disappointed,Neutral,3017,843,2026-03-15
+534,Twitter,Zomato,Saw an advertisement for a new show on Netflix.,Neutral,1981,381,2026-03-16
+535,Google Reviews,Myntra,Checked my order status. It says out for delivery. #happy,Neutral,2865,352,2026-03-06
+536,Twitter,Samsung,Paid for premium but still seeing ads. This is unacceptable. #disappointed,Negative,406,166,2026-03-28
+537,Instagram,Flipkart,Scrolling through my order history from last month.,Neutral,2204,667,2026-03-14
+538,Twitter,Uber Eats,Reading product reviews before making a decision.,Neutral,1083,662,2026-03-06
+539,Google Reviews,Swiggy,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #happy,Positive,2255,433,2026-03-29
+540,Facebook,Flipkart,Size chart is completely wrong. Returned the item immediately. #feedback,Negative,3823,309,2026-03-22
+541,Twitter,Zomato,Order tracking shows the package is in transit.,Neutral,4190,678,2026-03-31
+542,Twitter,Uber Eats,Packaging was terrible. Product was broken on arrival. #feedback,Negative,522,344,2026-03-09
+543,Facebook,Flipkart,Ordered a birthday cake and it arrived smashed. Ruined the party. #feedback,Negative,1228,529,2026-03-25
+544,Reddit,Apple,The phone battery drains within 3 hours. Total waste of money.,Negative,1146,738,2026-03-01
+545,Reddit,Samsung,Logged into the app to check my order history. #feedback,Neutral,3180,754,2026-03-02
+546,Instagram,Myntra,The help center page loaded with a list of FAQs. #happy,Neutral,3897,928,2026-03-31
+547,Google Reviews,Amazon,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,2406,99,2026-03-16
+548,Google Reviews,Amazon,Best pizza I've ever had. Ordered again the same evening.,Positive,2749,670,2026-03-03
+549,Facebook,Samsung,Flipkart customer support is completely useless. Never buying again.,Negative,2714,380,2026-03-09
+550,Twitter,Uber Eats,The help center page loaded with a list of FAQs. #feedback,Neutral,439,887,2026-03-21
+551,Instagram,Myntra,The help center page loaded with a list of FAQs. #disappointed,Neutral,981,888,2026-03-22
+552,Twitter,Amazon,Size chart is completely wrong. Returned the item immediately. #feedback,Negative,1125,205,2026-03-11
+553,Facebook,Amazon,Received the Amazon package. Will open it later.,Neutral,662,499,2026-03-11
+554,Twitter,Zomato,Seamless checkout experience. Will recommend to all my friends.,Positive,3703,280,2026-03-07
+555,Twitter,Amazon,The customer care team was empathetic and resolved my issue fast. #happy,Positive,3552,648,2026-03-14
+556,Reddit,Zomato,Just renewed my Netflix subscription for another month.,Neutral,309,546,2026-03-07
+557,Google Reviews,Flipkart,Packaging was terrible. Product was broken on arrival. #disappointed,Negative,146,692,2026-03-01
+558,Facebook,Swiggy,Worst delivery experience ever. Package arrived torn and dirty.,Negative,1056,105,2026-03-13
+559,Twitter,Zomato,Saw an advertisement for a new show on Netflix.,Neutral,2442,971,2026-03-10
+560,Instagram,Apple,Received an email about a new product launch. #feedback,Neutral,4015,367,2026-03-25
+561,Twitter,Flipkart,The live streaming feature is buttery smooth. 10/10 experience. #happy,Positive,1837,744,2026-03-05
+562,Google Reviews,Amazon,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,1008,375,2026-03-23
+563,Facebook,Myntra,Swiggy support resolved my issue within minutes. Excellent service.,Positive,398,608,2026-03-02
+564,Twitter,Samsung,Super impressed with the quick refund. Will shop again.,Positive,3639,389,2026-03-04
+565,Instagram,Flipkart,The delivery partner called to confirm the address. #feedback,Neutral,76,308,2026-03-14
+566,Google Reviews,Amazon,Packaging was eco-friendly and the product was intact. Great job.,Positive,3431,850,2026-03-29
+567,Twitter,Netflix,Super impressed with the quick refund. Will shop again. #disappointed,Positive,4077,203,2026-03-20
+568,Instagram,Apple,Zomato order was 2 hours late and food arrived cold. Disgusting.,Negative,3356,302,2026-03-06
+569,Reddit,Apple,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,1921,2,2026-03-01
+570,Reddit,Amazon,The movie recommendation on Netflix was spot on. Loved it.,Positive,737,798,2026-03-17
+571,Instagram,Uber Eats,Product quality exceeded my expectations. Highly recommended! #disappointed,Positive,2425,270,2026-03-15
+572,Twitter,Swiggy,Had the best experience at this restaurant. Will definitely visit again!,Positive,2950,820,2026-03-22
+573,Twitter,Netflix,Driver couldn't find my location despite sharing live location.,Negative,375,9,2026-03-28
+574,Facebook,Uber Eats,Discount coupon worked perfectly. Got 40% off. Amazing deal! #happy,Positive,2197,899,2026-03-24
+575,Instagram,Netflix,The movie recommendation on Netflix was spot on. Loved it! #feedback,Positive,3283,409,2026-03-31
+576,Reddit,Samsung,Received an email about a new product launch. #feedback,Neutral,1366,115,2026-03-05
+577,Reddit,BigBasket,Customer support was very helpful and patient. 5 stars!,Positive,3954,821,2026-03-19
+578,Reddit,Apple,Just downloaded the latest update on my phone.,Neutral,236,883,2026-03-22
+579,Twitter,Samsung,Best pizza I've ever had. Ordered again the same evening.,Positive,3610,47,2026-03-03
+580,Google Reviews,BigBasket,Paid for premium but still seeing ads. This is unacceptable.,Negative,4628,229,2026-03-31
+581,Instagram,Uber Eats,Video quality drops every 5 minutes. Unwatchable experience. #disappointed,Negative,2832,679,2026-03-22
+582,Google Reviews,Zomato,This app is the biggest scam. Taking money without delivering service.,Negative,95,658,2026-03-30
+583,Instagram,Netflix,Great sound quality on these earphones. Best buy of the year!,Positive,4027,328,2026-03-08
+584,Google Reviews,Flipkart,Subscription auto-renewed without any reminder. Scam behavior.,Negative,4509,658,2026-03-13
+585,Reddit,Uber Eats,Just renewed my Netflix subscription for another month.,Neutral,4694,458,2026-03-03
+586,Twitter,Uber Eats,Logged into the app to check my order history.,Neutral,145,105,2026-03-13
+587,Google Reviews,Zomato,Received the Amazon package. Will open it later.,Neutral,744,810,2026-03-20
+588,Reddit,Apple,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,2976,845,2026-03-02
+589,Google Reviews,BigBasket,Flipkart customer support is completely useless. Never buying again.,Negative,4914,484,2026-03-23
+590,Twitter,Flipkart,Chatbot is completely useless and never connects to a human agent.,Negative,17,349,2026-03-12
+591,Twitter,Zomato,Three-day delivery turned into three weeks. No updates at all.,Negative,1344,504,2026-03-05
+592,Google Reviews,Flipkart,Received the Amazon package. Will open it later. #disappointed,Neutral,1536,123,2026-03-30
+593,Instagram,Apple,Placed my Zomato order. Waiting for delivery. #happy,Neutral,882,775,2026-03-14
+594,Reddit,BigBasket,The new iPhone camera quality is outstanding. Apple never disappoints. #disappointed,Positive,4130,137,2026-03-31
+595,Twitter,Myntra,Logged into the app to check my order history.,Neutral,3545,858,2026-03-19
+596,Google Reviews,Amazon,Customer support put me on hold for a few minutes.,Neutral,1051,106,2026-03-13
+597,Google Reviews,Flipkart,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,2241,407,2026-03-31
+598,Instagram,Amazon,Video quality drops every 5 minutes. Unwatchable experience. #feedback,Negative,3381,616,2026-03-23
+599,Google Reviews,Apple,Reading product reviews before making a decision.,Neutral,4534,647,2026-03-07
+600,Facebook,Apple,Zomato order was 2 hours late and food arrived cold. Disgusting.,Negative,1086,727,2026-03-21
+601,Twitter,Apple,Seamless checkout experience. Will recommend to all my friends.,Positive,4606,491,2026-03-19
+602,Google Reviews,Swiggy,Scrolling through my order history from last month.,Neutral,3460,827,2026-03-01
+603,Reddit,Amazon,Order tracking shows the package is in transit.,Neutral,434,686,2026-03-02
+604,Facebook,Swiggy,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,1199,859,2026-03-02
+605,Twitter,Apple,Three-day delivery turned into three weeks. No updates at all.,Negative,3707,104,2026-03-20
+606,Google Reviews,Samsung,Downloaded the receipt for my recent purchase.,Neutral,1946,523,2026-03-26
+607,Reddit,Samsung,Food was absolutely stale. Had food poisoning after eating this. #disappointed,Negative,2561,989,2026-03-18
+608,Facebook,Flipkart,Had the best experience at this restaurant. Will definitely visit again.,Positive,3629,849,2026-03-08
+609,Instagram,Swiggy,Packaging was terrible. Product was broken on arrival.,Negative,3676,181,2026-03-22
+610,Google Reviews,Netflix,Product quality exceeded my expectations. Highly recommended!,Positive,3090,41,2026-03-14
+611,Instagram,BigBasket,Received wrong item and now customer care is not picking up.,Negative,2089,5,2026-03-11
+612,Instagram,Apple,The restaurant menu had a lot of options to choose from.,Neutral,4889,52,2026-03-25
+613,Google Reviews,Apple,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,597,802,2026-03-23
+614,Google Reviews,Netflix,Driver couldn't find my location despite sharing live location.,Negative,4138,163,2026-03-14
+615,Facebook,Flipkart,Received a confirmation SMS for my booking.,Neutral,1747,679,2026-03-11
+616,Instagram,BigBasket,Subscription auto-renewed without any reminder. Scam behavior. #feedback,Negative,4345,486,2026-03-18
+617,Facebook,Uber Eats,Netflix's new series is absolutely mind-blowing. Binge-watched all night.,Positive,1968,926,2026-03-21
+618,Facebook,Samsung,Worst delivery experience ever. Package arrived torn and dirty.,Negative,928,395,2026-03-09
+619,Google Reviews,Apple,Received a confirmation SMS for my booking.,Neutral,4213,822,2026-03-17
+620,Facebook,Flipkart,Checked my order status. It says out for delivery.,Neutral,2624,526,2026-03-03
+621,Google Reviews,Zomato,Packaging was eco-friendly and the product was intact. Great job.,Positive,536,215,2026-03-22
+622,Instagram,Myntra,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,3565,662,2026-03-27
+623,Reddit,Apple,Product quality exceeded my expectations. Highly recommended!,Positive,310,89,2026-03-03
+624,Google Reviews,Netflix,Had the best experience at this restaurant. Will definitely visit again! #happy,Positive,4710,841,2026-03-08
+625,Reddit,Samsung,Paid for premium but still seeing ads. This is unacceptable.,Negative,3547,323,2026-03-01
+626,Twitter,BigBasket,This app is the biggest scam. Taking money without delivering service.,Negative,518,774,2026-03-24
+627,Twitter,Apple,The help center page loaded with a list of FAQs.,Neutral,4119,108,2026-03-10
+628,Reddit,Samsung,Prices are misleading. Hidden charges at checkout are ridiculous. #disappointed,Negative,3236,841,2026-03-22
+629,Google Reviews,Flipkart,Flipkart sale saved me so much money. Totally worth it!,Positive,1117,764,2026-03-13
+630,Instagram,Swiggy,Received a confirmation SMS for my booking.,Neutral,3056,980,2026-03-31
+631,Twitter,Zomato,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,4691,610,2026-03-13
+632,Instagram,Apple,Checked the price comparison across multiple platforms. #disappointed,Neutral,1734,422,2026-03-29
+633,Instagram,Flipkart,Reading product reviews before making a decision.,Neutral,2070,198,2026-03-04
+634,Reddit,Myntra,Food was delicious and portions were generous. Worth every rupee.,Positive,599,297,2026-03-22
+635,Instagram,BigBasket,App update is smooth and the UI looks amazing now.,Positive,3991,974,2026-03-11
+636,Instagram,Netflix,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,2335,634,2026-03-03
+637,Reddit,Apple,The live streaming feature is buttery smooth. 10/10 experience. #feedback,Positive,2504,710,2026-03-19
+638,Reddit,Amazon,Really happy with my purchase. Exactly as described online. #feedback,Positive,39,320,2026-03-08
+639,Facebook,Amazon,Flipkart customer support is completely useless. Never buying again.,Negative,2716,898,2026-03-16
+640,Facebook,Uber Eats,The restaurant menu had a lot of options to choose from.,Neutral,4519,111,2026-03-06
+641,Google Reviews,Flipkart,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,2156,751,2026-03-29
+642,Google Reviews,Zomato,Product quality exceeded my expectations. Highly recommended!,Positive,4766,592,2026-03-13
+643,Facebook,Myntra,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,4421,483,2026-03-21
+644,Instagram,BigBasket,Really happy with my purchase. Exactly as described online. #feedback,Positive,2383,137,2026-03-15
+645,Facebook,Myntra,Saw an advertisement for a new show on Netflix. #disappointed,Neutral,86,678,2026-03-08
+646,Instagram,Amazon,The customer care team was empathetic and resolved my issue fast. #happy,Positive,4639,971,2026-03-19
+647,Twitter,Flipkart,The subscription plan is affordable and the content is top-notch.,Positive,3994,237,2026-03-03
+648,Twitter,Flipkart,Paid for premium but still seeing ads. This is unacceptable.,Negative,4242,929,2026-03-26
+649,Reddit,Zomato,Chatbot is completely useless and never connects to a human agent.,Negative,326,664,2026-03-11
+650,Facebook,BigBasket,Super impressed with the quick refund. Will shop again.,Positive,4459,583,2026-03-06
+651,Google Reviews,Netflix,Size chart is completely wrong. Returned the item immediately.,Negative,4232,257,2026-03-13
+652,Facebook,Uber Eats,Flipkart customer support is completely useless. Never buying again.,Negative,3949,908,2026-03-20
+653,Instagram,Flipkart,Zomato delivery was super fast today! Loved the packaging 🎉 #happy,Positive,631,526,2026-03-21
+654,Instagram,Amazon,Received wrong item and now customer care is not picking up.,Negative,2967,616,2026-03-23
+655,Facebook,Netflix,Delivery boy was very polite and on time. Appreciate it. #happy,Positive,3944,691,2026-03-16
+656,Instagram,Samsung,Customer support put me on hold for a few minutes.,Neutral,183,249,2026-03-02
+657,Google Reviews,Zomato,Best pizza I've ever had. Ordered again the same evening.,Positive,4688,150,2026-03-02
+658,Google Reviews,Samsung,The customer care team was empathetic and resolved my issue fast.,Positive,4909,992,2026-03-19
+659,Instagram,Uber Eats,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,4968,482,2026-03-28
+660,Reddit,BigBasket,Customer support put me on hold for a few minutes.,Neutral,1169,813,2026-03-19
+661,Facebook,Uber Eats,Food was delicious and portions were generous. Worth every rupee.,Positive,4886,604,2026-03-03
+662,Instagram,Netflix,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,135,207,2026-03-17
+663,Google Reviews,Netflix,Saw an advertisement for a new show on Netflix.,Neutral,1453,487,2026-03-29
+664,Reddit,Amazon,Swiggy support resolved my issue within minutes. Excellent service!,Positive,4943,552,2026-03-27
+665,Reddit,Apple,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,355,714,2026-03-17
+666,Reddit,Apple,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,4825,823,2026-03-24
+667,Instagram,Swiggy,Scrolling through my order history from last month. #disappointed,Neutral,3908,784,2026-03-08
+668,Google Reviews,Samsung,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,2111,193,2026-03-01
+669,Twitter,Samsung,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,1682,704,2026-03-26
+670,Twitter,Amazon,Driver couldn't find my location despite sharing live location.,Negative,3490,667,2026-03-19
+671,Reddit,BigBasket,App crashes every time I try to checkout. Fix your bugs.,Negative,2995,626,2026-03-09
+672,Google Reviews,Myntra,Placed my Zomato order. Waiting for delivery. #happy,Neutral,3952,183,2026-03-12
+673,Facebook,BigBasket,Downloaded the receipt for my recent purchase.,Neutral,2820,792,2026-03-23
+674,Twitter,Flipkart,Placed my Zomato order. Waiting for delivery.,Neutral,3658,801,2026-03-23
+675,Google Reviews,Samsung,Great sound quality on these earphones. Best buy of the year!,Positive,2772,820,2026-03-18
+676,Twitter,Netflix,Had the best experience at this restaurant. Will definitely visit again! #happy,Positive,1190,482,2026-03-30
+677,Facebook,Flipkart,The app asked me to rate my recent experience.,Neutral,3037,81,2026-03-20
+678,Google Reviews,Myntra,Swiggy support resolved my issue within minutes. Excellent service!,Positive,2346,728,2026-03-31
+679,Reddit,Uber Eats,Customer support was very helpful and patient. 5 stars.,Positive,87,206,2026-03-28
+680,Twitter,BigBasket,Order tracking shows the package is in transit.,Neutral,4182,528,2026-03-23
+681,Twitter,Apple,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,1959,670,2026-03-01
+682,Reddit,Apple,Great sound quality on these earphones. Best buy of the year! #disappointed,Positive,3237,415,2026-03-19
+683,Twitter,Netflix,Zomato order was 2 hours late and food arrived cold. Disgusting.,Negative,4502,291,2026-03-24
+684,Facebook,Flipkart,Downloaded the receipt for my recent purchase. #feedback,Neutral,4967,986,2026-03-07
+685,Twitter,Swiggy,Received an email about a new product launch.,Neutral,1433,416,2026-03-17
+686,Facebook,Apple,Super impressed with the quick refund. Will shop again.,Positive,958,822,2026-03-17
+687,Reddit,Samsung,App crashes every time I try to checkout. Fix your bugs.,Negative,4613,495,2026-03-25
+688,Reddit,BigBasket,Worst delivery experience ever. Package arrived torn and dirty. #feedback,Negative,224,493,2026-03-04
+689,Instagram,Flipkart,Paid for premium but still seeing ads. This is unacceptable. #disappointed,Negative,2586,422,2026-03-31
+690,Facebook,Flipkart,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,2353,95,2026-03-13
+691,Instagram,Uber Eats,Video quality drops every 5 minutes. Unwatchable experience.,Negative,2571,362,2026-03-07
+692,Instagram,Uber Eats,Scrolling through my order history from last month.,Neutral,1635,240,2026-03-24
+693,Instagram,Flipkart,The phone battery drains within 3 hours. Total waste of money.,Negative,2045,856,2026-03-20
+694,Twitter,Netflix,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,4035,628,2026-03-01
+695,Facebook,BigBasket,Received a confirmation SMS for my booking. #disappointed,Neutral,2583,504,2026-03-29
+696,Instagram,Myntra,Scrolling through my order history from last month. #feedback,Neutral,2295,407,2026-03-08
+697,Google Reviews,Samsung,Scrolling through my order history from last month.,Neutral,3918,962,2026-03-18
+698,Instagram,Uber Eats,Swiggy support resolved my issue within minutes. Excellent service! #feedback,Positive,986,715,2026-03-17
+699,Twitter,Zomato,Received an email about a new product launch.,Neutral,1726,388,2026-03-19
+700,Google Reviews,Swiggy,Packaging was eco-friendly and the product was intact. Great job! #feedback,Positive,1533,561,2026-03-09
+701,Google Reviews,Apple,The phone battery drains within 3 hours. Total waste of money. #feedback,Negative,2997,188,2026-03-16
+702,Facebook,Apple,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,3281,286,2026-03-15
+703,Instagram,Netflix,Food was delicious and portions were generous. Worth every rupee.,Positive,2211,823,2026-03-08
+704,Instagram,Amazon,Downloaded the receipt for my recent purchase.,Neutral,1225,484,2026-03-26
+705,Reddit,Amazon,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #happy,Positive,4235,546,2026-03-24
+706,Facebook,Myntra,Driver couldn't find my location despite sharing live location.,Negative,4651,48,2026-03-13
+707,Instagram,Swiggy,Packaging was eco-friendly and the product was intact. Great job!,Positive,3903,859,2026-03-21
+708,Facebook,Swiggy,Packaging was eco-friendly and the product was intact. Great job.,Positive,2957,368,2026-03-18
+709,Twitter,Samsung,Downloaded the receipt for my recent purchase. #feedback,Neutral,993,359,2026-03-28
+710,Facebook,Apple,Zomato order was 2 hours late and food arrived cold. Disgusting! #happy,Negative,4181,499,2026-03-25
+711,Google Reviews,Swiggy,Checked my order status. It says out for delivery. #disappointed,Neutral,3799,646,2026-03-31
+712,Facebook,Samsung,The subscription plan is affordable and the content is top-notch.,Positive,4682,414,2026-03-28
+713,Facebook,Flipkart,Product quality exceeded my expectations. Highly recommended!,Positive,2568,324,2026-03-21
+714,Reddit,Swiggy,Three-day delivery turned into three weeks. No updates at all.,Negative,3644,799,2026-03-28
+715,Instagram,Amazon,Chatbot is completely useless and never connects to a human agent.,Negative,189,128,2026-03-24
+716,Twitter,Flipkart,The phone battery drains within 3 hours. Total waste of money.,Negative,1367,406,2026-03-04
+717,Google Reviews,Zomato,Packaging was eco-friendly and the product was intact. Great job! #disappointed,Positive,215,789,2026-03-13
+718,Facebook,BigBasket,The app is asking for a software update.,Neutral,1272,86,2026-03-21
+719,Instagram,Swiggy,This app is the biggest scam. Taking money without delivering service.,Negative,3630,641,2026-03-05
+720,Twitter,Apple,Best pizza I've ever had. Ordered again the same evening.,Positive,2664,884,2026-03-16
+721,Reddit,Amazon,The restaurant menu had a lot of options to choose from.,Neutral,4417,181,2026-03-19
+722,Google Reviews,Swiggy,Received an email about a new product launch.,Neutral,2844,493,2026-03-18
+723,Facebook,Apple,Swiggy cancelled my order without notice. Wasted my dinner plans. #disappointed,Negative,3376,266,2026-03-05
+724,Google Reviews,Amazon,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,2817,293,2026-03-16
+725,Reddit,Uber Eats,Checked the price comparison across multiple platforms.,Neutral,2454,9,2026-03-25
+726,Instagram,Zomato,The app asked me to rate my recent experience.,Neutral,4490,382,2026-03-07
+727,Instagram,Amazon,Received the Amazon package. Will open it later.,Neutral,3192,848,2026-03-13
+728,Reddit,Flipkart,Flipkart customer support is completely useless. Never buying again.,Negative,4232,782,2026-03-26
+729,Google Reviews,Swiggy,Product is fake. The quality is terrible compared to what was shown.,Negative,3382,192,2026-03-28
+730,Facebook,Netflix,App update is smooth and the UI looks amazing now.,Positive,3730,632,2026-03-15
+731,Facebook,Zomato,Product is fake. The quality is terrible compared to what was shown.,Negative,1246,50,2026-03-18
+732,Facebook,Swiggy,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,1024,732,2026-03-15
+733,Instagram,Zomato,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,4043,222,2026-03-11
+734,Facebook,Uber Eats,Browsing through Flipkart for some deals. #feedback,Neutral,259,338,2026-03-03
+735,Reddit,Netflix,The subscription plan is affordable and the content is top-notch. #disappointed,Positive,4449,481,2026-03-06
+736,Twitter,Netflix,The live streaming feature is buttery smooth. 10/10 experience. #feedback,Positive,2039,394,2026-03-25
+737,Twitter,Flipkart,Just downloaded the latest update on my phone.,Neutral,3775,752,2026-03-25
+738,Reddit,Swiggy,Packaging was eco-friendly and the product was intact. Great job! #happy,Positive,2646,162,2026-03-21
+739,Reddit,Swiggy,The new iPhone camera quality is outstanding. Apple never disappoints. #disappointed,Positive,1627,369,2026-03-29
+740,Instagram,Samsung,Had the best experience at this restaurant. Will definitely visit again!,Positive,2658,15,2026-03-06
+741,Instagram,Zomato,Received wrong item and now customer care is not picking up. #disappointed,Negative,344,595,2026-03-26
+742,Twitter,Flipkart,Got a notification about a flash sale starting tomorrow. #happy,Neutral,1291,511,2026-03-03
+743,Facebook,Amazon,Video quality drops every 5 minutes. Unwatchable experience.,Negative,4393,810,2026-03-04
+744,Facebook,Myntra,Best pizza I've ever had. Ordered again the same evening.,Positive,2845,824,2026-03-29
+745,Reddit,Apple,Just downloaded the latest update on my phone.,Neutral,1103,256,2026-03-29
+746,Reddit,Myntra,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2414,555,2026-03-23
+747,Instagram,Myntra,The product page says it will be delivered by Friday.,Neutral,2848,331,2026-03-24
+748,Google Reviews,Amazon,The restaurant menu had a lot of options to choose from.,Neutral,564,543,2026-03-05
+749,Google Reviews,Apple,Checked my order status. It says out for delivery. #feedback,Neutral,3719,0,2026-03-25
+750,Instagram,Zomato,Saw an advertisement for a new show on Netflix.,Neutral,2982,794,2026-03-20
+751,Twitter,Myntra,The phone battery drains within 3 hours. Total waste of money.,Negative,3174,194,2026-03-17
+752,Facebook,Apple,Logged into the app to check my order history.,Neutral,3357,656,2026-03-11
+753,Twitter,Zomato,Love the new features in the latest app update. So intuitive.,Positive,1063,182,2026-03-28
+754,Reddit,Flipkart,Swiggy support resolved my issue within minutes. Excellent service!,Positive,808,32,2026-03-19
+755,Google Reviews,BigBasket,This app is the biggest scam. Taking money without delivering service.,Negative,2096,50,2026-03-12
+756,Instagram,Uber Eats,Flipkart customer support is completely useless. Never buying again.,Negative,655,479,2026-03-26
+757,Reddit,Apple,Customer support was very helpful and patient. 5 stars.,Positive,477,843,2026-03-20
+758,Twitter,Swiggy,Product is fake. The quality is terrible compared to what was shown.,Negative,638,967,2026-03-07
+759,Instagram,Myntra,Order tracking shows the package is in transit.,Neutral,3156,194,2026-03-07
+760,Instagram,Myntra,The app is asking for a software update.,Neutral,4572,425,2026-03-24
+761,Reddit,Samsung,Super impressed with the quick refund. Will shop again.,Positive,852,170,2026-03-26
+762,Facebook,Amazon,Food was delicious and portions were generous. Worth every rupee.,Positive,4373,614,2026-03-15
+763,Facebook,Apple,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,3377,782,2026-03-21
+764,Instagram,BigBasket,The app asked me to rate my recent experience.,Neutral,4469,219,2026-03-13
+765,Reddit,Uber Eats,The delivery partner called to confirm the address. #feedback,Neutral,3252,0,2026-03-24
+766,Twitter,Myntra,Swiggy support resolved my issue within minutes. Excellent service.,Positive,1106,911,2026-03-10
+767,Instagram,Apple,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,177,790,2026-03-27
+768,Twitter,Uber Eats,Received wrong item and now customer care is not picking up.,Negative,2913,159,2026-03-05
+769,Instagram,Flipkart,Paid for premium but still seeing ads. This is unacceptable.,Negative,2099,830,2026-03-10
+770,Instagram,Netflix,The movie recommendation on Netflix was spot on. Loved it.,Positive,2659,811,2026-03-16
+771,Google Reviews,Netflix,Seamless checkout experience. Will recommend to all my friends.,Positive,4876,657,2026-03-10
+772,Twitter,Apple,Swiggy support resolved my issue within minutes. Excellent service!,Positive,2850,900,2026-03-27
+773,Instagram,BigBasket,The app asked me to rate my recent experience.,Neutral,93,649,2026-03-25
+774,Google Reviews,Zomato,Size chart is completely wrong. Returned the item immediately. #disappointed,Negative,2615,552,2026-03-19
+775,Instagram,Amazon,Really happy with my purchase. Exactly as described online.,Positive,413,689,2026-03-24
+776,Google Reviews,Myntra,Placed my Zomato order. Waiting for delivery.,Neutral,737,227,2026-03-14
+777,Instagram,Apple,Three-day delivery turned into three weeks. No updates at all.,Negative,676,487,2026-03-19
+778,Twitter,Samsung,Had the best experience at this restaurant. Will definitely visit again!,Positive,4110,444,2026-03-25
+779,Google Reviews,Flipkart,Best pizza I've ever had. Ordered again the same evening. #happy,Positive,3996,404,2026-03-21
+780,Google Reviews,Myntra,Scrolling through my order history from last month.,Neutral,2017,248,2026-03-03
+781,Google Reviews,Netflix,Product is fake. The quality is terrible compared to what was shown.,Negative,921,687,2026-03-14
+782,Instagram,Apple,Swiggy app is showing estimated 35 minutes delivery time. #feedback,Neutral,2822,608,2026-03-21
+783,Facebook,BigBasket,Flipkart sale saved me so much money. Totally worth it!,Positive,3622,638,2026-03-05
+784,Instagram,Apple,Just downloaded the latest update on my phone.,Neutral,1277,775,2026-03-24
+785,Twitter,Flipkart,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,1209,889,2026-03-27
+786,Twitter,Swiggy,Food was absolutely stale. Had food poisoning after eating this. #disappointed,Negative,3686,482,2026-03-01
+787,Google Reviews,Flipkart,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1669,559,2026-03-17
+788,Instagram,Zomato,Paid for premium but still seeing ads. This is unacceptable.,Negative,3085,596,2026-03-29
+789,Instagram,Zomato,The app is asking for a software update. #disappointed,Neutral,2326,205,2026-03-26
+790,Twitter,Netflix,Product is fake. The quality is terrible compared to what was shown. #disappointed,Negative,3183,676,2026-03-09
+791,Facebook,Samsung,Chatbot is completely useless and never connects to a human agent.,Negative,1893,389,2026-03-17
+792,Google Reviews,Myntra,Packaging was eco-friendly and the product was intact. Great job! #feedback,Positive,721,190,2026-03-07
+793,Twitter,Zomato,Saw an advertisement for a new show on Netflix.,Neutral,2026,944,2026-03-17
+794,Reddit,Amazon,The new update broke all my preferences. Terrible UX design. #feedback,Negative,150,355,2026-03-22
+795,Facebook,Flipkart,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,4106,282,2026-03-26
+796,Twitter,Myntra,Customer support was very helpful and patient. 5 stars! #feedback,Positive,2295,230,2026-03-05
+797,Instagram,Netflix,Video quality drops every 5 minutes. Unwatchable experience.,Negative,3131,533,2026-03-31
+798,Google Reviews,Amazon,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,3493,993,2026-03-10
+799,Instagram,Flipkart,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1135,594,2026-03-18
+800,Google Reviews,Amazon,Zomato order was 2 hours late and food arrived cold. Disgusting! #happy,Negative,3523,930,2026-03-25
+801,Twitter,Myntra,The subscription plan is affordable and the content is top-notch. #happy,Positive,4366,971,2026-03-24
+802,Instagram,Zomato,Delivery boy was very polite and on time. Appreciate it. #happy,Positive,2610,901,2026-03-14
+803,Facebook,Amazon,Received the Amazon package. Will open it later. #feedback,Neutral,1539,109,2026-03-05
+804,Google Reviews,Swiggy,Food was delicious and portions were generous. Worth every rupee.,Positive,4961,580,2026-03-20
+805,Twitter,Apple,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,651,704,2026-03-25
+806,Google Reviews,Uber Eats,Customer support put me on hold for a few minutes.,Neutral,3063,188,2026-03-28
+807,Instagram,Amazon,This app is the biggest scam. Taking money without delivering service.,Negative,1583,231,2026-03-02
+808,Reddit,Flipkart,Received the Amazon package. Will open it later. #disappointed,Neutral,1661,775,2026-03-07
+809,Google Reviews,Uber Eats,App update is smooth and the UI looks amazing now. #happy,Positive,2661,887,2026-03-15
+810,Twitter,BigBasket,Worst delivery experience ever. Package arrived torn and dirty.,Negative,3116,737,2026-03-11
+811,Twitter,Uber Eats,Placed my Zomato order. Waiting for delivery.,Neutral,3742,846,2026-03-29
+812,Google Reviews,Samsung,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,321,571,2026-03-13
+813,Facebook,Uber Eats,Order tracking shows the package is in transit.,Neutral,3260,905,2026-03-10
+814,Reddit,Swiggy,Food was absolutely stale. Had food poisoning after eating this.,Negative,446,706,2026-03-17
+815,Reddit,Netflix,The subscription plan is affordable and the content is top-notch.,Positive,4101,115,2026-03-06
+816,Reddit,Apple,The help center page loaded with a list of FAQs. #happy,Neutral,3693,25,2026-03-06
+817,Twitter,Swiggy,Received an email about a new product launch. #happy,Neutral,2654,708,2026-03-21
+818,Twitter,Uber Eats,Great sound quality on these earphones. Best buy of the year!,Positive,2973,87,2026-03-17
+819,Google Reviews,Samsung,This app is the biggest scam. Taking money without delivering service. #happy,Negative,359,786,2026-03-06
+820,Instagram,Amazon,Subscription auto-renewed without any reminder. Scam behavior.,Negative,420,429,2026-03-10
+821,Instagram,Netflix,The new update broke all my preferences. Terrible UX design.,Negative,1077,983,2026-03-07
+822,Reddit,Uber Eats,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,4084,556,2026-03-26
+823,Instagram,BigBasket,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,3897,464,2026-03-14
+824,Google Reviews,Zomato,Just downloaded the latest update on my phone.,Neutral,2004,903,2026-03-18
+825,Instagram,Amazon,Received wrong item and now customer care is not picking up.,Negative,451,668,2026-03-12
+826,Google Reviews,BigBasket,Swiggy support resolved my issue within minutes. Excellent service!,Positive,2444,339,2026-03-30
+827,Reddit,Amazon,The movie recommendation on Netflix was spot on. Loved it!,Positive,1321,688,2026-03-10
+828,Google Reviews,Apple,Scrolling through my order history from last month. #happy,Neutral,293,95,2026-03-25
+829,Reddit,Netflix,Prices are misleading. Hidden charges at checkout are ridiculous. #feedback,Negative,3500,863,2026-03-18
+830,Instagram,Netflix,App update is smooth and the UI looks amazing now. #feedback,Positive,2248,337,2026-03-17
+831,Instagram,BigBasket,Received the Amazon package. Will open it later.,Neutral,476,111,2026-03-19
+832,Google Reviews,Swiggy,The app is asking for a software update. #disappointed,Neutral,3498,623,2026-03-28
+833,Google Reviews,BigBasket,Driver couldn't find my location despite sharing live location.,Negative,2898,949,2026-03-05
+834,Reddit,Uber Eats,Notification says my cashback will be credited in 2 days.,Neutral,1473,904,2026-03-20
+835,Twitter,Netflix,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,196,476,2026-03-21
+836,Reddit,Samsung,Delivery boy was very polite and on time. Appreciate it.,Positive,372,341,2026-03-12
+837,Instagram,Swiggy,Downloaded the receipt for my recent purchase.,Neutral,2084,809,2026-03-03
+838,Google Reviews,Apple,The new update broke all my preferences. Terrible UX design.,Negative,50,116,2026-03-22
+839,Google Reviews,BigBasket,Subscription auto-renewed without any reminder. Scam behavior. #feedback,Negative,238,852,2026-03-06
+840,Reddit,Uber Eats,The live streaming feature is buttery smooth. 10/10 experience. #feedback,Positive,291,661,2026-03-05
+841,Reddit,Myntra,Customer support put me on hold for a few minutes.,Neutral,2745,473,2026-03-26
+842,Facebook,BigBasket,Received the Amazon package. Will open it later.,Neutral,2584,568,2026-03-18
+843,Facebook,Apple,Amazon Prime delivery in just 1 day. Great experience as always.,Positive,542,992,2026-03-05
+844,Reddit,Myntra,Received wrong item and now customer care is not picking up. #disappointed,Negative,1359,584,2026-03-20
+845,Twitter,Swiggy,This app is the biggest scam. Taking money without delivering service.,Negative,2576,726,2026-03-02
+846,Reddit,Flipkart,Product is fake. The quality is terrible compared to what was shown.,Negative,3044,462,2026-03-27
+847,Facebook,Amazon,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,919,383,2026-03-26
+848,Reddit,Myntra,Swiggy support resolved my issue within minutes. Excellent service!,Positive,204,818,2026-03-16
+849,Facebook,Uber Eats,Saw an advertisement for a new show on Netflix.,Neutral,4289,317,2026-03-25
+850,Google Reviews,Amazon,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,1680,741,2026-03-02
+851,Google Reviews,Netflix,Received an email about a new product launch.,Neutral,33,318,2026-03-30
+852,Reddit,Zomato,The new iPhone camera quality is outstanding. Apple never disappoints. #disappointed,Positive,844,533,2026-03-25
+853,Facebook,Flipkart,The new update broke all my preferences. Terrible UX design.,Negative,2628,205,2026-03-07
+854,Facebook,Uber Eats,Food was absolutely stale. Had food poisoning after eating this.,Negative,963,279,2026-03-05
+855,Twitter,BigBasket,Great sound quality on these earphones. Best buy of the year!,Positive,4584,526,2026-03-04
+856,Facebook,Swiggy,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,1159,965,2026-03-23
+857,Twitter,Swiggy,Food was absolutely stale. Had food poisoning after eating this.,Negative,2774,553,2026-03-15
+858,Reddit,Zomato,Had the best experience at this restaurant. Will definitely visit again!,Positive,867,392,2026-03-02
+859,Instagram,BigBasket,The movie recommendation on Netflix was spot on. Loved it!,Positive,4855,644,2026-03-27
+860,Facebook,Flipkart,Checked my order status. It says out for delivery. #feedback,Neutral,4370,80,2026-03-30
+861,Reddit,Netflix,The restaurant menu had a lot of options to choose from.,Neutral,3732,317,2026-03-22
+862,Instagram,Amazon,The restaurant menu had a lot of options to choose from.,Neutral,2113,934,2026-03-12
+863,Facebook,Apple,Placed my Zomato order. Waiting for delivery.,Neutral,3713,499,2026-03-01
+864,Facebook,Uber Eats,App update is smooth and the UI looks amazing now.,Positive,3778,866,2026-03-06
+865,Google Reviews,Amazon,Food was absolutely stale. Had food poisoning after eating this.,Negative,4161,105,2026-03-13
+866,Twitter,Swiggy,Super impressed with the quick refund. Will shop again.,Positive,4364,472,2026-03-13
+867,Instagram,Myntra,Received the Amazon package. Will open it later.,Neutral,1302,997,2026-03-16
+868,Instagram,BigBasket,This app is the biggest scam. Taking money without delivering service. #disappointed,Negative,3531,803,2026-03-14
+869,Instagram,Amazon,Notification says my cashback will be credited in 2 days.,Neutral,638,757,2026-03-30
+870,Google Reviews,BigBasket,Scrolling through my order history from last month.,Neutral,3792,333,2026-03-18
+871,Facebook,Samsung,Packaging was eco-friendly and the product was intact. Great job!,Positive,570,612,2026-03-04
+872,Twitter,Netflix,Size chart is completely wrong. Returned the item immediately. #feedback,Negative,1782,836,2026-03-05
+873,Instagram,Uber Eats,The help center page loaded with a list of FAQs.,Neutral,4352,298,2026-03-13
+874,Instagram,Apple,Scrolling through my order history from last month.,Neutral,2455,583,2026-03-26
+875,Facebook,Netflix,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,4773,8,2026-03-20
+876,Facebook,Zomato,Reading product reviews before making a decision.,Neutral,3024,922,2026-03-18
+877,Google Reviews,Apple,Had the best experience at this restaurant. Will definitely visit again.,Positive,898,881,2026-03-10
+878,Google Reviews,Samsung,Flipkart sale saved me so much money. Totally worth it! #happy,Positive,2606,728,2026-03-13
+879,Google Reviews,Flipkart,Just renewed my Netflix subscription for another month.,Neutral,1420,486,2026-03-05
+880,Reddit,Amazon,The live streaming feature is buttery smooth. 10/10 experience.,Positive,2363,893,2026-03-22
+881,Twitter,Zomato,Best pizza I've ever had. Ordered again the same evening.,Positive,1179,738,2026-03-29
+882,Twitter,Amazon,The product page says it will be delivered by Friday.,Neutral,3406,880,2026-03-15
+883,Google Reviews,Samsung,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,4522,839,2026-03-15
+884,Instagram,Samsung,This app is the biggest scam. Taking money without delivering service.,Negative,4952,7,2026-03-19
+885,Google Reviews,Swiggy,Logged into the app to check my order history.,Neutral,3365,948,2026-03-18
+886,Twitter,BigBasket,Scrolling through my order history from last month.,Neutral,3958,721,2026-03-12
+887,Twitter,Amazon,Love the new features in the latest app update. So intuitive.,Positive,4312,879,2026-03-25
+888,Twitter,Myntra,Received wrong item and now customer care is not picking up.,Negative,4997,90,2026-03-08
+889,Google Reviews,BigBasket,Got a notification about a flash sale starting tomorrow.,Neutral,2559,627,2026-03-02
+890,Reddit,Myntra,Video quality drops every 5 minutes. Unwatchable experience. #disappointed,Negative,3843,587,2026-03-24
+891,Facebook,Swiggy,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1372,36,2026-03-23
+892,Reddit,BigBasket,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,1385,586,2026-03-02
+893,Reddit,Netflix,Three-day delivery turned into three weeks. No updates at all. #disappointed,Negative,1038,517,2026-03-03
+894,Google Reviews,Swiggy,Received wrong item and now customer care is not picking up.,Negative,2254,878,2026-03-09
+895,Instagram,BigBasket,Netflix's new series is absolutely mind-blowing. Binge-watched all night.,Positive,1238,674,2026-03-15
+896,Instagram,Uber Eats,Packaging was terrible. Product was broken on arrival. #happy,Negative,1481,818,2026-03-17
+897,Instagram,BigBasket,Swiggy support resolved my issue within minutes. Excellent service!,Positive,1262,857,2026-03-16
+898,Reddit,Amazon,Received the Amazon package. Will open it later.,Neutral,1727,591,2026-03-24
+899,Facebook,Netflix,The refund was not credited even after 15 days. Chasing support.,Negative,430,171,2026-03-15
+900,Reddit,Myntra,Just renewed my Netflix subscription for another month.,Neutral,1914,388,2026-03-22
+901,Instagram,Myntra,This app is the biggest scam. Taking money without delivering service.,Negative,3561,12,2026-03-10
+902,Facebook,Myntra,Checked my order status. It says out for delivery.,Neutral,336,99,2026-03-30
+903,Google Reviews,Swiggy,Checked the price comparison across multiple platforms. #feedback,Neutral,2744,276,2026-03-09
+904,Google Reviews,Samsung,Packaging was eco-friendly and the product was intact. Great job.,Positive,3777,791,2026-03-22
+905,Facebook,Amazon,The phone battery drains within 3 hours. Total waste of money.,Negative,2566,560,2026-03-01
+906,Reddit,Netflix,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,4302,106,2026-03-22
+907,Facebook,Swiggy,Checked my order status. It says out for delivery.,Neutral,1581,34,2026-03-01
+908,Instagram,BigBasket,The movie recommendation on Netflix was spot on. Loved it.,Positive,997,725,2026-03-31
+909,Instagram,Samsung,Delivery boy was very polite and on time. Appreciate it.,Positive,4637,822,2026-03-31
+910,Instagram,Swiggy,Food was delicious and portions were generous. Worth every rupee.,Positive,2413,478,2026-03-22
+911,Reddit,Apple,Product quality exceeded my expectations. Highly recommended!,Positive,2108,165,2026-03-25
+912,Reddit,Samsung,Product quality exceeded my expectations. Highly recommended!,Positive,2725,61,2026-03-09
+913,Twitter,Uber Eats,Paid for premium but still seeing ads. This is unacceptable. #happy,Negative,1643,624,2026-03-13
+914,Instagram,Myntra,Seamless checkout experience. Will recommend to all my friends.,Positive,3532,223,2026-03-20
+915,Facebook,Netflix,Super impressed with the quick refund. Will shop again.,Positive,285,74,2026-03-03
+916,Twitter,Uber Eats,Scrolling through my order history from last month. #feedback,Neutral,1219,668,2026-03-21
+917,Reddit,Swiggy,Zomato delivery was super fast today. Loved the packaging 🎉,Positive,1241,716,2026-03-11
+918,Reddit,Uber Eats,Placed my Zomato order. Waiting for delivery.,Neutral,3572,413,2026-03-28
+919,Reddit,Uber Eats,App update is smooth and the UI looks amazing now.,Positive,992,580,2026-03-18
+920,Facebook,Samsung,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,452,647,2026-03-31
+921,Facebook,Netflix,The movie recommendation on Netflix was spot on. Loved it.,Positive,3765,778,2026-03-25
+922,Google Reviews,Zomato,Three-day delivery turned into three weeks. No updates at all.,Negative,3147,676,2026-03-07
+923,Facebook,Uber Eats,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,695,906,2026-03-21
+924,Twitter,Flipkart,Just downloaded the latest update on my phone.,Neutral,207,737,2026-03-19
+925,Twitter,Myntra,The phone battery drains within 3 hours. Total waste of money.,Negative,2520,511,2026-03-18
+926,Facebook,Zomato,Checked my order status. It says out for delivery.,Neutral,2766,806,2026-03-24
+927,Instagram,Myntra,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,3754,962,2026-03-22
+928,Google Reviews,Flipkart,Checked the price comparison across multiple platforms.,Neutral,590,37,2026-03-24
+929,Twitter,Uber Eats,The subscription plan is affordable and the content is top-notch.,Positive,375,248,2026-03-23
+930,Twitter,Swiggy,Best pizza I've ever had. Ordered again the same evening.,Positive,797,467,2026-03-20
+931,Twitter,Uber Eats,The customer care team was empathetic and resolved my issue fast.,Positive,4874,818,2026-03-20
+932,Reddit,Apple,Flipkart customer support is completely useless. Never buying again.,Negative,3293,332,2026-03-04
+933,Instagram,Zomato,Scrolling through my order history from last month. #happy,Neutral,4858,177,2026-03-11
+934,Instagram,Samsung,App update is smooth and the UI looks amazing now. #disappointed,Positive,1376,713,2026-03-12
+935,Instagram,BigBasket,The delivery partner called to confirm the address. #happy,Neutral,333,136,2026-03-04
+936,Reddit,Netflix,Size chart is completely wrong. Returned the item immediately.,Negative,52,7,2026-03-06
+937,Reddit,Amazon,The movie recommendation on Netflix was spot on. Loved it! #feedback,Positive,1688,146,2026-03-21
+938,Instagram,Amazon,Product is fake. The quality is terrible compared to what was shown.,Negative,308,610,2026-03-06
+939,Facebook,Apple,Logged into the app to check my order history.,Neutral,3430,4,2026-03-18
+940,Google Reviews,Netflix,The phone battery drains within 3 hours. Total waste of money.,Negative,2964,883,2026-03-25
+941,Instagram,Swiggy,Received a confirmation SMS for my booking. #happy,Neutral,434,198,2026-03-04
+942,Instagram,Amazon,Really happy with my purchase. Exactly as described online.,Positive,353,55,2026-03-21
+943,Reddit,Swiggy,Chatbot is completely useless and never connects to a human agent.,Negative,2738,631,2026-03-26
+944,Twitter,Myntra,Received an email about a new product launch.,Neutral,1440,161,2026-03-26
+945,Twitter,Netflix,Flipkart sale saved me so much money. Totally worth it.,Positive,1927,738,2026-03-15
+946,Instagram,Apple,The help center page loaded with a list of FAQs. #feedback,Neutral,1884,797,2026-03-04
+947,Instagram,Samsung,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,1638,384,2026-03-29
+948,Google Reviews,Uber Eats,Flipkart customer support is completely useless. Never buying again. #disappointed,Negative,445,911,2026-03-14
+949,Reddit,Amazon,The subscription plan is affordable and the content is top-notch.,Positive,3173,382,2026-03-05
+950,Facebook,Swiggy,Received an email about a new product launch.,Neutral,1656,343,2026-03-05
+951,Instagram,Netflix,Swiggy support resolved my issue within minutes. Excellent service! #disappointed,Positive,3813,469,2026-03-14
+952,Facebook,BigBasket,The customer care team was empathetic and resolved my issue fast.,Positive,1284,808,2026-03-26
+953,Reddit,Myntra,The customer care team was empathetic and resolved my issue fast.,Positive,4007,882,2026-03-07
+954,Twitter,Samsung,Got a notification about a flash sale starting tomorrow.,Neutral,2020,253,2026-03-11
+955,Instagram,BigBasket,The app asked me to rate my recent experience.,Neutral,41,427,2026-03-02
+956,Google Reviews,Zomato,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,3487,543,2026-03-13
+957,Reddit,Flipkart,Customer support put me on hold for a few minutes. #disappointed,Neutral,680,571,2026-03-25
+958,Instagram,Apple,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,2423,244,2026-03-21
+959,Facebook,Amazon,The movie recommendation on Netflix was spot on. Loved it! #disappointed,Positive,3762,878,2026-03-19
+960,Reddit,Amazon,The help center page loaded with a list of FAQs. #disappointed,Neutral,3320,189,2026-03-26
+961,Twitter,Netflix,Packaging was terrible. Product was broken on arrival.,Negative,3152,914,2026-03-23
+962,Reddit,Swiggy,Subscription auto-renewed without any reminder. Scam behavior. #disappointed,Negative,4443,589,2026-03-26
+963,Facebook,Zomato,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,4216,968,2026-03-30
+964,Reddit,Apple,Chatbot is completely useless and never connects to a human agent.,Negative,3812,633,2026-03-02
+965,Google Reviews,Netflix,Chatbot is completely useless and never connects to a human agent.,Negative,4593,726,2026-03-25
+966,Instagram,Myntra,Netflix keeps buffering even on high-speed internet. Very frustrating. #happy,Negative,930,664,2026-03-16
+967,Instagram,Apple,The help center page loaded with a list of FAQs.,Neutral,2889,919,2026-03-09
+968,Twitter,Netflix,Saw an advertisement for a new show on Netflix.,Neutral,3054,353,2026-03-15
+969,Google Reviews,Myntra,The product page says it will be delivered by Friday. #disappointed,Neutral,2394,462,2026-03-20
+970,Reddit,Netflix,Packaging was terrible. Product was broken on arrival.,Negative,656,400,2026-03-29
+971,Twitter,Amazon,Seamless checkout experience. Will recommend to all my friends.,Positive,2260,114,2026-03-23
+972,Instagram,Myntra,The subscription plan is affordable and the content is top-notch.,Positive,185,300,2026-03-14
+973,Facebook,Samsung,Received a confirmation SMS for my booking. #happy,Neutral,3636,755,2026-03-21
+974,Twitter,Zomato,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,1903,854,2026-03-31
+975,Google Reviews,Apple,Order tracking shows the package is in transit. #feedback,Neutral,2673,497,2026-03-19
+976,Facebook,BigBasket,The app is asking for a software update.,Neutral,1080,919,2026-03-26
+977,Instagram,Uber Eats,The new update broke all my preferences. Terrible UX design. #happy,Negative,3046,994,2026-03-10
+978,Facebook,Uber Eats,Had the best experience at this restaurant. Will definitely visit again! #happy,Positive,1362,633,2026-03-30
+979,Instagram,Amazon,Great sound quality on these earphones. Best buy of the year!,Positive,1320,243,2026-03-04
+980,Instagram,Uber Eats,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2133,378,2026-03-06
+981,Facebook,Apple,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,1211,381,2026-03-15
+982,Facebook,Netflix,Received a confirmation SMS for my booking.,Neutral,204,414,2026-03-30
+983,Facebook,Amazon,Logged into the app to check my order history. #happy,Neutral,35,993,2026-03-24
+984,Facebook,Uber Eats,Received a confirmation SMS for my booking.,Neutral,2374,992,2026-03-31
+985,Reddit,Apple,Scrolling through my order history from last month.,Neutral,920,749,2026-03-16
+986,Google Reviews,Netflix,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2523,25,2026-03-13
+987,Twitter,Apple,Flipkart customer support is completely useless. Never buying again.,Negative,450,622,2026-03-21
+988,Instagram,Zomato,The live streaming feature is buttery smooth. 10/10 experience. #happy,Positive,684,551,2026-03-28
+989,Reddit,Flipkart,Checked my order status. It says out for delivery.,Neutral,4017,325,2026-03-20
+990,Facebook,Samsung,Reading product reviews before making a decision.,Neutral,1211,733,2026-03-28
+991,Facebook,Zomato,Swiggy app is showing estimated 35 minutes delivery time. #feedback,Neutral,2331,353,2026-03-12
+992,Twitter,Flipkart,The new update broke all my preferences. Terrible UX design.,Negative,3639,759,2026-03-14
+993,Reddit,Samsung,Just downloaded the latest update on my phone.,Neutral,1143,855,2026-03-19
+994,Facebook,Uber Eats,The movie recommendation on Netflix was spot on. Loved it!,Positive,4303,343,2026-03-03
+995,Reddit,Swiggy,Size chart is completely wrong. Returned the item immediately.,Negative,3395,179,2026-03-18
+996,Instagram,Samsung,The restaurant menu had a lot of options to choose from.,Neutral,2371,567,2026-03-16
+997,Facebook,Uber Eats,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,4581,757,2026-03-15
+998,Instagram,Swiggy,Flipkart customer support is completely useless. Never buying again.,Negative,2458,978,2026-03-21
+999,Facebook,Samsung,Got a notification about a flash sale starting tomorrow.,Neutral,1469,503,2026-03-30
+1000,Facebook,Uber Eats,Worst delivery experience ever. Package arrived torn and dirty.,Negative,546,613,2026-03-24
+1001,Reddit,Swiggy,Chatbot is completely useless and never connects to a human agent.,Negative,3899,997,2026-03-23
+1002,Google Reviews,Zomato,Delivery boy was very polite and on time. Appreciate it.,Positive,2126,166,2026-03-19
+1003,Reddit,Amazon,Customer support was very helpful and patient. 5 stars! #happy,Positive,2927,167,2026-03-02
+1004,Facebook,Zomato,Product is fake. The quality is terrible compared to what was shown. #feedback,Negative,2374,298,2026-03-17
+1005,Instagram,Netflix,Product quality exceeded my expectations. Highly recommended.,Positive,4905,770,2026-03-06
+1006,Facebook,Swiggy,Received a confirmation SMS for my booking. #feedback,Neutral,2969,98,2026-03-18
+1007,Twitter,Amazon,The help center page loaded with a list of FAQs.,Neutral,4244,288,2026-03-12
+1008,Instagram,Netflix,The product page says it will be delivered by Friday.,Neutral,1784,158,2026-03-17
+1009,Google Reviews,Myntra,Flipkart customer support is completely useless. Never buying again.,Negative,4358,729,2026-03-18
+1010,Twitter,Netflix,Love the new features in the latest app update. So intuitive!,Positive,1075,945,2026-03-01
+1011,Facebook,Amazon,Customer support put me on hold for a few minutes. #feedback,Neutral,3620,911,2026-03-20
+1012,Facebook,Zomato,Order tracking shows the package is in transit.,Neutral,971,227,2026-03-05
+1013,Instagram,Flipkart,The subscription plan is affordable and the content is top-notch. #happy,Positive,1066,80,2026-03-14
+1014,Reddit,Samsung,Love the new features in the latest app update. So intuitive!,Positive,348,201,2026-03-04
+1015,Twitter,Swiggy,Swiggy support resolved my issue within minutes. Excellent service! #disappointed,Positive,354,67,2026-03-10
+1016,Google Reviews,Flipkart,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,4813,922,2026-03-07
+1017,Twitter,Amazon,Food was delicious and portions were generous. Worth every rupee.,Positive,2272,971,2026-03-19
+1018,Google Reviews,BigBasket,The refund was not credited even after 15 days. Chasing support.,Negative,1981,517,2026-03-19
+1019,Twitter,Myntra,App update is smooth and the UI looks amazing now.,Positive,1777,732,2026-03-07
+1020,Twitter,Netflix,Food was absolutely stale. Had food poisoning after eating this.,Negative,1753,942,2026-03-17
+1021,Google Reviews,Amazon,Got a notification about a flash sale starting tomorrow.,Neutral,3601,689,2026-03-31
+1022,Reddit,Samsung,Super impressed with the quick refund. Will shop again. #happy,Positive,1755,526,2026-03-08
+1023,Twitter,Uber Eats,Received the Amazon package. Will open it later. #disappointed,Neutral,903,532,2026-03-05
+1024,Facebook,Myntra,Logged into the app to check my order history.,Neutral,332,84,2026-03-11
+1025,Facebook,Uber Eats,Logged into the app to check my order history. #disappointed,Neutral,4918,753,2026-03-10
+1026,Reddit,Swiggy,Just downloaded the latest update on my phone.,Neutral,3505,193,2026-03-28
+1027,Facebook,Amazon,App update is smooth and the UI looks amazing now.,Positive,104,690,2026-03-16
+1028,Google Reviews,Netflix,Super impressed with the quick refund. Will shop again.,Positive,976,146,2026-03-13
+1029,Instagram,Netflix,Just renewed my Netflix subscription for another month.,Neutral,2979,998,2026-03-07
+1030,Reddit,Netflix,Video quality drops every 5 minutes. Unwatchable experience.,Negative,1907,858,2026-03-14
+1031,Google Reviews,BigBasket,Logged into the app to check my order history.,Neutral,2236,774,2026-03-26
+1032,Google Reviews,Samsung,Just renewed my Netflix subscription for another month. #feedback,Neutral,3969,523,2026-03-09
+1033,Twitter,Swiggy,The subscription plan is affordable and the content is top-notch.,Positive,4008,509,2026-03-08
+1034,Twitter,Netflix,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,4080,694,2026-03-01
+1035,Facebook,Amazon,Seamless checkout experience. Will recommend to all my friends.,Positive,2480,636,2026-03-20
+1036,Google Reviews,Uber Eats,Packaging was eco-friendly and the product was intact. Great job.,Positive,3817,206,2026-03-10
+1037,Facebook,Myntra,Logged into the app to check my order history.,Neutral,2814,828,2026-03-28
+1038,Reddit,Netflix,Received a confirmation SMS for my booking.,Neutral,3142,460,2026-03-11
+1039,Twitter,Zomato,Size chart is completely wrong. Returned the item immediately.,Negative,1448,570,2026-03-22
+1040,Reddit,Amazon,Prices are misleading. Hidden charges at checkout are ridiculous. #happy,Negative,2559,732,2026-03-13
+1041,Reddit,Myntra,The product page says it will be delivered by Friday.,Neutral,4418,585,2026-03-16
+1042,Twitter,Samsung,Got a notification about a flash sale starting tomorrow.,Neutral,2157,506,2026-03-19
+1043,Facebook,Zomato,Size chart is completely wrong. Returned the item immediately. #feedback,Negative,230,604,2026-03-02
+1044,Google Reviews,Zomato,Best pizza I've ever had. Ordered again the same evening. #feedback,Positive,2795,389,2026-03-04
+1045,Reddit,Apple,Swiggy app is showing estimated 35 minutes delivery time. #feedback,Neutral,462,677,2026-03-08
+1046,Facebook,BigBasket,Worst delivery experience ever. Package arrived torn and dirty.,Negative,695,932,2026-03-23
+1047,Facebook,Amazon,App update is smooth and the UI looks amazing now.,Positive,161,551,2026-03-11
+1048,Reddit,BigBasket,Swiggy support resolved my issue within minutes. Excellent service.,Positive,4216,923,2026-03-14
+1049,Reddit,BigBasket,Product is fake. The quality is terrible compared to what was shown.,Negative,182,324,2026-03-13
+1050,Google Reviews,Netflix,Scrolling through my order history from last month.,Neutral,4000,102,2026-03-23
+1051,Google Reviews,Apple,Netflix keeps buffering even on high-speed internet. Very frustrating. #feedback,Negative,1365,629,2026-03-10
+1052,Reddit,Netflix,Chatbot is completely useless and never connects to a human agent.,Negative,4389,219,2026-03-10
+1053,Google Reviews,Samsung,Paid for premium but still seeing ads. This is unacceptable. #disappointed,Negative,1850,639,2026-03-24
+1054,Facebook,Swiggy,The movie recommendation on Netflix was spot on. Loved it.,Positive,551,580,2026-03-26
+1055,Instagram,Apple,The app is asking for a software update.,Neutral,628,667,2026-03-27
+1056,Google Reviews,Apple,Prices are misleading. Hidden charges at checkout are ridiculous. #feedback,Negative,1639,424,2026-03-13
+1057,Google Reviews,Amazon,App crashes every time I try to checkout. Fix your bugs.,Negative,152,642,2026-03-23
+1058,Reddit,Flipkart,Order tracking shows the package is in transit.,Neutral,3828,274,2026-03-30
+1059,Twitter,Myntra,Checked the price comparison across multiple platforms.,Neutral,1643,373,2026-03-15
+1060,Facebook,Samsung,The subscription plan is affordable and the content is top-notch.,Positive,3360,326,2026-03-28
+1061,Facebook,Swiggy,App update is smooth and the UI looks amazing now. #happy,Positive,1315,262,2026-03-22
+1062,Twitter,Amazon,The phone battery drains within 3 hours. Total waste of money.,Negative,1572,28,2026-03-08
+1063,Google Reviews,Samsung,The new update broke all my preferences. Terrible UX design.,Negative,3457,662,2026-03-29
+1064,Facebook,Amazon,Swiggy support resolved my issue within minutes. Excellent service!,Positive,238,264,2026-03-26
+1065,Twitter,Uber Eats,Received wrong item and now customer care is not picking up.,Negative,163,56,2026-03-28
+1066,Facebook,Netflix,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,3334,918,2026-03-12
+1067,Instagram,Flipkart,The movie recommendation on Netflix was spot on. Loved it.,Positive,916,584,2026-03-24
+1068,Google Reviews,Myntra,Saw an advertisement for a new show on Netflix.,Neutral,2062,508,2026-03-29
+1069,Twitter,Apple,The movie recommendation on Netflix was spot on. Loved it.,Positive,2697,852,2026-03-19
+1070,Instagram,Amazon,This app is the biggest scam. Taking money without delivering service. #happy,Negative,875,179,2026-03-07
+1071,Facebook,BigBasket,Received wrong item and now customer care is not picking up.,Negative,458,502,2026-03-18
+1072,Google Reviews,Samsung,Packaging was terrible. Product was broken on arrival. #disappointed,Negative,3890,699,2026-03-08
+1073,Reddit,Apple,Received wrong item and now customer care is not picking up. #happy,Negative,2524,21,2026-03-21
+1074,Instagram,Swiggy,Swiggy support resolved my issue within minutes. Excellent service.,Positive,4527,393,2026-03-10
+1075,Instagram,Uber Eats,Chatbot is completely useless and never connects to a human agent.,Negative,3182,8,2026-03-30
+1076,Twitter,Flipkart,Placed my Zomato order. Waiting for delivery. #feedback,Neutral,2436,215,2026-03-28
+1077,Facebook,Samsung,Great sound quality on these earphones. Best buy of the year.,Positive,277,280,2026-03-28
+1078,Reddit,Apple,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,3460,897,2026-03-30
+1079,Facebook,Myntra,Packaging was eco-friendly and the product was intact. Great job.,Positive,543,360,2026-03-14
+1080,Twitter,Zomato,The delivery partner called to confirm the address. #feedback,Neutral,1505,645,2026-03-15
+1081,Instagram,Swiggy,Discount coupon worked perfectly. Got 40% off. Amazing deal! #disappointed,Positive,2570,589,2026-03-03
+1082,Google Reviews,Amazon,Love the new features in the latest app update. So intuitive!,Positive,4866,702,2026-03-14
+1083,Instagram,Swiggy,Driver couldn't find my location despite sharing live location.,Negative,1421,703,2026-03-19
+1084,Twitter,Samsung,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,3011,186,2026-03-13
+1085,Twitter,Myntra,Size chart is completely wrong. Returned the item immediately.,Negative,1873,928,2026-03-03
+1086,Instagram,Zomato,The restaurant menu had a lot of options to choose from. #happy,Neutral,3285,632,2026-03-14
+1087,Facebook,Amazon,Paid for premium but still seeing ads. This is unacceptable.,Negative,4646,120,2026-03-01
+1088,Reddit,Netflix,The app is asking for a software update.,Neutral,1838,730,2026-03-07
+1089,Reddit,Samsung,The live streaming feature is buttery smooth. 10/10 experience. #feedback,Positive,1066,441,2026-03-28
+1090,Instagram,Samsung,Netflix keeps buffering even on high-speed internet. Very frustrating. #happy,Negative,1477,418,2026-03-26
+1091,Facebook,Flipkart,The subscription plan is affordable and the content is top-notch. #disappointed,Positive,3694,929,2026-03-08
+1092,Twitter,Uber Eats,Packaging was terrible. Product was broken on arrival.,Negative,1091,892,2026-03-11
+1093,Reddit,Samsung,Placed my Zomato order. Waiting for delivery.,Neutral,4892,262,2026-03-03
+1094,Facebook,Flipkart,Packaging was eco-friendly and the product was intact. Great job!,Positive,3857,930,2026-03-12
+1095,Google Reviews,BigBasket,The new iPhone camera quality is outstanding. Apple never disappoints. #disappointed,Positive,3120,309,2026-03-13
+1096,Twitter,BigBasket,Packaging was terrible. Product was broken on arrival.,Negative,1469,266,2026-03-06
+1097,Reddit,Amazon,Saw an advertisement for a new show on Netflix.,Neutral,734,324,2026-03-23
+1098,Facebook,Netflix,The app is asking for a software update.,Neutral,2566,45,2026-03-05
+1099,Facebook,Samsung,Logged into the app to check my order history.,Neutral,2317,924,2026-03-29
+1100,Facebook,Samsung,Paid for premium but still seeing ads. This is unacceptable.,Negative,1351,323,2026-03-24
+1101,Reddit,Zomato,The product page says it will be delivered by Friday.,Neutral,1547,152,2026-03-02
+1102,Reddit,Swiggy,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,1339,722,2026-03-15
+1103,Twitter,Uber Eats,The app asked me to rate my recent experience. #disappointed,Neutral,2920,726,2026-03-18
+1104,Twitter,Amazon,The product page says it will be delivered by Friday.,Neutral,1012,357,2026-03-03
+1105,Instagram,Myntra,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,2234,576,2026-03-29
+1106,Twitter,Myntra,The help center page loaded with a list of FAQs.,Neutral,4675,184,2026-03-14
+1107,Twitter,Apple,Product quality exceeded my expectations. Highly recommended! #happy,Positive,212,291,2026-03-22
+1108,Google Reviews,Netflix,Delivery boy was very polite and on time. Appreciate it.,Positive,2650,157,2026-03-01
+1109,Reddit,Uber Eats,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,2206,608,2026-03-22
+1110,Google Reviews,Uber Eats,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,2661,970,2026-03-24
+1111,Twitter,Swiggy,Notification says my cashback will be credited in 2 days.,Neutral,2647,817,2026-03-02
+1112,Reddit,Swiggy,Product quality exceeded my expectations. Highly recommended!,Positive,1458,245,2026-03-31
+1113,Instagram,Amazon,Just renewed my Netflix subscription for another month.,Neutral,3182,798,2026-03-13
+1114,Facebook,Uber Eats,Food was absolutely stale. Had food poisoning after eating this.,Negative,3541,753,2026-03-26
+1115,Twitter,Apple,The new update broke all my preferences. Terrible UX design. #happy,Negative,4199,204,2026-03-16
+1116,Facebook,BigBasket,Checked my order status. It says out for delivery.,Neutral,4917,433,2026-03-03
+1117,Instagram,Samsung,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,3489,95,2026-03-02
+1118,Instagram,Amazon,Reading product reviews before making a decision. #feedback,Neutral,4057,539,2026-03-21
+1119,Reddit,Samsung,The app is asking for a software update. #disappointed,Neutral,648,928,2026-03-26
+1120,Instagram,Swiggy,Customer support put me on hold for a few minutes.,Neutral,2036,535,2026-03-14
+1121,Twitter,Zomato,Three-day delivery turned into three weeks. No updates at all.,Negative,4205,110,2026-03-17
+1122,Reddit,BigBasket,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,2075,363,2026-03-09
+1123,Twitter,Netflix,The help center page loaded with a list of FAQs.,Neutral,3791,183,2026-03-26
+1124,Twitter,Samsung,Food was delicious and portions were generous. Worth every rupee.,Positive,2438,321,2026-03-19
+1125,Facebook,Apple,Received an email about a new product launch.,Neutral,1533,216,2026-03-06
+1126,Twitter,Samsung,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,4377,18,2026-03-01
+1127,Instagram,Uber Eats,Placed my Zomato order. Waiting for delivery.,Neutral,3769,708,2026-03-13
+1128,Google Reviews,Apple,The product page says it will be delivered by Friday.,Neutral,3235,823,2026-03-10
+1129,Twitter,Flipkart,The movie recommendation on Netflix was spot on. Loved it!,Positive,916,835,2026-03-01
+1130,Reddit,Amazon,The live streaming feature is buttery smooth. 10/10 experience.,Positive,1980,446,2026-03-27
+1131,Facebook,Uber Eats,Checked the price comparison across multiple platforms.,Neutral,1213,485,2026-03-14
+1132,Instagram,Uber Eats,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,3973,482,2026-03-01
+1133,Facebook,BigBasket,Checked my order status. It says out for delivery.,Neutral,3209,52,2026-03-11
+1134,Reddit,Samsung,Netflix's new series is absolutely mind-blowing. Binge-watched all night.,Positive,4060,754,2026-03-19
+1135,Reddit,Samsung,The delivery partner called to confirm the address.,Neutral,3982,525,2026-03-19
+1136,Twitter,Myntra,The product page says it will be delivered by Friday.,Neutral,155,432,2026-03-19
+1137,Reddit,Uber Eats,Driver couldn't find my location despite sharing live location. #disappointed,Negative,957,506,2026-03-20
+1138,Reddit,Zomato,The refund was not credited even after 15 days. Chasing support.,Negative,1321,294,2026-03-24
+1139,Reddit,Flipkart,The live streaming feature is buttery smooth. 10/10 experience.,Positive,4158,224,2026-03-19
+1140,Facebook,Samsung,Video quality drops every 5 minutes. Unwatchable experience.,Negative,3414,853,2026-03-31
+1141,Google Reviews,Flipkart,Chatbot is completely useless and never connects to a human agent.,Negative,2313,707,2026-03-24
+1142,Instagram,Flipkart,The movie recommendation on Netflix was spot on. Loved it!,Positive,1280,620,2026-03-16
+1143,Facebook,Flipkart,Packaging was eco-friendly and the product was intact. Great job!,Positive,1715,570,2026-03-02
+1144,Facebook,Amazon,Amazon Prime delivery in just 1 day! Great experience as always. #feedback,Positive,1431,847,2026-03-28
+1145,Facebook,Samsung,Saw an advertisement for a new show on Netflix.,Neutral,933,632,2026-03-08
+1146,Facebook,Apple,Delivery boy was very polite and on time. Appreciate it. #happy,Positive,2910,787,2026-03-02
+1147,Google Reviews,BigBasket,Downloaded the receipt for my recent purchase.,Neutral,853,723,2026-03-02
+1148,Twitter,BigBasket,Just downloaded the latest update on my phone.,Neutral,4994,800,2026-03-28
+1149,Twitter,Amazon,Super impressed with the quick refund. Will shop again.,Positive,967,891,2026-03-07
+1150,Facebook,Uber Eats,Chatbot is completely useless and never connects to a human agent.,Negative,4144,510,2026-03-24
+1151,Facebook,Apple,Packaging was eco-friendly and the product was intact. Great job.,Positive,1128,125,2026-03-28
+1152,Twitter,Flipkart,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,3880,349,2026-03-10
+1153,Facebook,Apple,Saw an advertisement for a new show on Netflix.,Neutral,3399,369,2026-03-21
+1154,Reddit,Flipkart,Worst delivery experience ever. Package arrived torn and dirty.,Negative,1130,821,2026-03-14
+1155,Google Reviews,Apple,Received the Amazon package. Will open it later.,Neutral,243,453,2026-03-05
+1156,Facebook,Apple,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,3290,790,2026-03-06
+1157,Twitter,Amazon,The app asked me to rate my recent experience. #disappointed,Neutral,4706,59,2026-03-21
+1158,Reddit,Myntra,Order tracking shows the package is in transit. #feedback,Neutral,2493,738,2026-03-24
+1159,Facebook,Myntra,Driver couldn't find my location despite sharing live location.,Negative,5000,942,2026-03-05
+1160,Instagram,Myntra,Just renewed my Netflix subscription for another month.,Neutral,3622,714,2026-03-12
+1161,Twitter,Zomato,Just renewed my Netflix subscription for another month. #happy,Neutral,4402,342,2026-03-13
+1162,Twitter,Myntra,Best pizza I've ever had. Ordered again the same evening.,Positive,4520,319,2026-03-17
+1163,Twitter,Myntra,Video quality drops every 5 minutes. Unwatchable experience.,Negative,4853,264,2026-03-08
+1164,Twitter,Zomato,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,3055,265,2026-03-21
+1165,Twitter,Netflix,Saw an advertisement for a new show on Netflix.,Neutral,3676,305,2026-03-19
+1166,Instagram,BigBasket,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,4633,731,2026-03-29
+1167,Facebook,Swiggy,Checked the price comparison across multiple platforms. #happy,Neutral,4692,688,2026-03-05
+1168,Facebook,Myntra,Size chart is completely wrong. Returned the item immediately.,Negative,4770,197,2026-03-27
+1169,Instagram,Samsung,Chatbot is completely useless and never connects to a human agent.,Negative,3375,83,2026-03-03
+1170,Reddit,Flipkart,Customer support was very helpful and patient. 5 stars!,Positive,3654,79,2026-03-12
+1171,Google Reviews,Myntra,The app is asking for a software update.,Neutral,3234,892,2026-03-09
+1172,Reddit,Uber Eats,The help center page loaded with a list of FAQs.,Neutral,4010,749,2026-03-14
+1173,Instagram,Uber Eats,Great sound quality on these earphones. Best buy of the year.,Positive,3749,132,2026-03-31
+1174,Instagram,Uber Eats,Reading product reviews before making a decision.,Neutral,3877,33,2026-03-24
+1175,Google Reviews,Samsung,Great sound quality on these earphones. Best buy of the year!,Positive,903,123,2026-03-12
+1176,Google Reviews,Amazon,Scrolling through my order history from last month.,Neutral,964,380,2026-03-10
+1177,Reddit,Zomato,Packaging was terrible. Product was broken on arrival. #feedback,Negative,1170,145,2026-03-26
+1178,Facebook,Flipkart,Browsing through Flipkart for some deals. #disappointed,Neutral,1499,838,2026-03-24
+1179,Google Reviews,Apple,The product page says it will be delivered by Friday.,Neutral,553,891,2026-03-02
+1180,Facebook,BigBasket,Browsing through Flipkart for some deals.,Neutral,3705,921,2026-03-11
+1181,Google Reviews,Amazon,Size chart is completely wrong. Returned the item immediately.,Negative,1134,516,2026-03-21
+1182,Reddit,Amazon,Received an email about a new product launch.,Neutral,2664,91,2026-03-26
+1183,Reddit,Apple,Received the Amazon package. Will open it later.,Neutral,4431,46,2026-03-31
+1184,Twitter,Amazon,Just downloaded the latest update on my phone.,Neutral,203,585,2026-03-21
+1185,Google Reviews,Netflix,The new update broke all my preferences. Terrible UX design.,Negative,1576,978,2026-03-20
+1186,Google Reviews,Flipkart,Received a confirmation SMS for my booking.,Neutral,3898,514,2026-03-29
+1187,Google Reviews,Amazon,Amazon Prime delivery in just 1 day. Great experience as always.,Positive,155,281,2026-03-26
+1188,Google Reviews,Uber Eats,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,693,826,2026-03-18
+1189,Twitter,Uber Eats,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,190,348,2026-03-14
+1190,Google Reviews,Apple,Food was delicious and portions were generous. Worth every rupee.,Positive,3129,263,2026-03-03
+1191,Instagram,Swiggy,Love the new features in the latest app update. So intuitive.,Positive,1179,187,2026-03-09
+1192,Reddit,Amazon,The movie recommendation on Netflix was spot on. Loved it! #happy,Positive,482,629,2026-03-31
+1193,Twitter,Swiggy,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,3194,101,2026-03-11
+1194,Facebook,Samsung,The subscription plan is affordable and the content is top-notch.,Positive,990,53,2026-03-07
+1195,Google Reviews,Myntra,The phone battery drains within 3 hours. Total waste of money. #happy,Negative,3154,972,2026-03-04
+1196,Reddit,Myntra,Product is fake. The quality is terrible compared to what was shown. #disappointed,Negative,3334,67,2026-03-16
+1197,Instagram,Zomato,Flipkart sale saved me so much money. Totally worth it.,Positive,2204,567,2026-03-31
+1198,Instagram,Swiggy,Packaging was eco-friendly and the product was intact. Great job.,Positive,4655,416,2026-03-15
+1199,Facebook,Myntra,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,1377,800,2026-03-08
+1200,Reddit,Zomato,Checked the price comparison across multiple platforms.,Neutral,8,832,2026-03-15
+1201,Twitter,Uber Eats,Three-day delivery turned into three weeks. No updates at all.,Negative,2238,612,2026-03-09
+1202,Instagram,BigBasket,Size chart is completely wrong. Returned the item immediately.,Negative,4180,288,2026-03-02
+1203,Twitter,Samsung,Great sound quality on these earphones. Best buy of the year! #disappointed,Positive,1007,850,2026-03-05
+1204,Instagram,BigBasket,Downloaded the receipt for my recent purchase. #feedback,Neutral,4135,980,2026-03-26
+1205,Facebook,Uber Eats,Driver couldn't find my location despite sharing live location.,Negative,2236,251,2026-03-22
+1206,Reddit,BigBasket,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,2690,16,2026-03-30
+1207,Reddit,Zomato,Discount coupon worked perfectly. Got 40% off. Amazing deal.,Positive,78,688,2026-03-06
+1208,Google Reviews,Netflix,Received the Amazon package. Will open it later.,Neutral,635,551,2026-03-01
+1209,Reddit,BigBasket,Just downloaded the latest update on my phone. #disappointed,Neutral,2932,396,2026-03-06
+1210,Facebook,Flipkart,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #disappointed,Positive,3641,9,2026-03-08
+1211,Facebook,Flipkart,Amazon Prime delivery in just 1 day. Great experience as always.,Positive,737,835,2026-03-20
+1212,Reddit,Apple,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,301,287,2026-03-16
+1213,Reddit,Netflix,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,2272,582,2026-03-17
+1214,Instagram,BigBasket,Logged into the app to check my order history.,Neutral,4939,578,2026-03-06
+1215,Twitter,Amazon,App update is smooth and the UI looks amazing now.,Positive,2126,955,2026-03-19
+1216,Twitter,Myntra,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,2071,697,2026-03-18
+1217,Twitter,Apple,Received an email about a new product launch. #disappointed,Neutral,3543,864,2026-03-14
+1218,Google Reviews,Uber Eats,Received wrong item and now customer care is not picking up.,Negative,4059,370,2026-03-17
+1219,Facebook,Samsung,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,4361,459,2026-03-11
+1220,Facebook,Netflix,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,4684,827,2026-03-01
+1221,Instagram,Flipkart,Flipkart customer support is completely useless. Never buying again.,Negative,1347,337,2026-03-10
+1222,Reddit,Samsung,App update is smooth and the UI looks amazing now.,Positive,196,606,2026-03-26
+1223,Twitter,Uber Eats,Subscription auto-renewed without any reminder. Scam behavior.,Negative,1952,981,2026-03-11
+1224,Instagram,Netflix,Had the best experience at this restaurant. Will definitely visit again.,Positive,4914,634,2026-03-15
+1225,Twitter,Netflix,Packaging was eco-friendly and the product was intact. Great job.,Positive,497,938,2026-03-02
+1226,Twitter,Amazon,Size chart is completely wrong. Returned the item immediately.,Negative,507,941,2026-03-26
+1227,Google Reviews,Samsung,Just downloaded the latest update on my phone. #disappointed,Neutral,538,104,2026-03-22
+1228,Reddit,Samsung,Customer support was very helpful and patient. 5 stars! #disappointed,Positive,785,632,2026-03-25
+1229,Google Reviews,Zomato,Received the Amazon package. Will open it later.,Neutral,3714,393,2026-03-15
+1230,Twitter,Uber Eats,Swiggy app is showing estimated 35 minutes delivery time. #disappointed,Neutral,4237,336,2026-03-19
+1231,Twitter,BigBasket,The live streaming feature is buttery smooth. 10/10 experience.,Positive,553,607,2026-03-26
+1232,Google Reviews,Swiggy,The live streaming feature is buttery smooth. 10/10 experience.,Positive,2911,431,2026-03-16
+1233,Instagram,Zomato,Just downloaded the latest update on my phone.,Neutral,495,130,2026-03-10
+1234,Facebook,Swiggy,The help center page loaded with a list of FAQs.,Neutral,4781,906,2026-03-18
+1235,Facebook,BigBasket,The subscription plan is affordable and the content is top-notch. #happy,Positive,2809,298,2026-03-12
+1236,Instagram,Myntra,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,4583,879,2026-03-02
+1237,Instagram,Flipkart,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,560,349,2026-03-07
+1238,Facebook,BigBasket,Got a notification about a flash sale starting tomorrow.,Neutral,4637,986,2026-03-11
+1239,Instagram,Netflix,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,3721,897,2026-03-26
+1240,Twitter,Flipkart,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,1886,477,2026-03-20
+1241,Facebook,Samsung,Amazon delivered a damaged product. Refund process is a nightmare. #happy,Negative,1681,409,2026-03-06
+1242,Twitter,Apple,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,245,568,2026-03-04
+1243,Instagram,BigBasket,The subscription plan is affordable and the content is top-notch. #feedback,Positive,2948,44,2026-03-01
+1244,Instagram,Flipkart,Zomato order was 2 hours late and food arrived cold. Disgusting! #happy,Negative,2146,736,2026-03-06
+1245,Instagram,Zomato,Video quality drops every 5 minutes. Unwatchable experience.,Negative,1442,863,2026-03-09
+1246,Instagram,Samsung,Packaging was eco-friendly and the product was intact. Great job.,Positive,909,346,2026-03-30
+1247,Instagram,Apple,Netflix keeps buffering even on high-speed internet. Very frustrating. #feedback,Negative,3050,676,2026-03-06
+1248,Twitter,Netflix,The app is asking for a software update.,Neutral,1183,903,2026-03-30
+1249,Google Reviews,Samsung,Best pizza I've ever had. Ordered again the same evening.,Positive,3065,325,2026-03-20
+1250,Google Reviews,BigBasket,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,1549,874,2026-03-18
+1251,Instagram,Zomato,Three-day delivery turned into three weeks. No updates at all. #happy,Negative,2294,893,2026-03-05
+1252,Twitter,Uber Eats,Reading product reviews before making a decision.,Neutral,531,171,2026-03-17
+1253,Google Reviews,Uber Eats,This app is the biggest scam. Taking money without delivering service. #feedback,Negative,1466,329,2026-03-23
+1254,Reddit,Uber Eats,Packaging was terrible. Product was broken on arrival.,Negative,2198,595,2026-03-13
+1255,Instagram,Flipkart,The help center page loaded with a list of FAQs.,Neutral,3703,883,2026-03-08
+1256,Reddit,Samsung,Placed my Zomato order. Waiting for delivery. #happy,Neutral,4680,160,2026-03-30
+1257,Twitter,Amazon,Packaging was terrible. Product was broken on arrival.,Negative,688,302,2026-03-15
+1258,Google Reviews,Zomato,Order tracking shows the package is in transit.,Neutral,3811,524,2026-03-20
+1259,Reddit,Samsung,Video quality drops every 5 minutes. Unwatchable experience.,Negative,3350,376,2026-03-26
+1260,Reddit,Zomato,Logged into the app to check my order history. #feedback,Neutral,1471,452,2026-03-08
+1261,Twitter,Swiggy,Paid for premium but still seeing ads. This is unacceptable. #disappointed,Negative,4110,525,2026-03-18
+1262,Twitter,Netflix,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,584,368,2026-03-02
+1263,Instagram,Apple,Received a confirmation SMS for my booking. #happy,Neutral,2048,309,2026-03-24
+1264,Google Reviews,Amazon,Received wrong item and now customer care is not picking up.,Negative,4449,934,2026-03-09
+1265,Facebook,Samsung,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #feedback,Positive,3323,841,2026-03-19
+1266,Google Reviews,Amazon,Netflix's new series is absolutely mind-blowing. Binge-watched all night.,Positive,3256,233,2026-03-08
+1267,Google Reviews,BigBasket,Netflix keeps buffering even on high-speed internet. Very frustrating.,Negative,4527,775,2026-03-15
+1268,Facebook,Flipkart,The restaurant menu had a lot of options to choose from.,Neutral,3512,788,2026-03-31
+1269,Reddit,Myntra,Browsing through Flipkart for some deals. #happy,Neutral,246,383,2026-03-05
+1270,Twitter,Uber Eats,Scrolling through my order history from last month. #happy,Neutral,2905,347,2026-03-08
+1271,Reddit,Myntra,Browsing through Flipkart for some deals.,Neutral,2454,333,2026-03-19
+1272,Instagram,Apple,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,4654,644,2026-03-26
+1273,Instagram,Samsung,Scrolling through my order history from last month.,Neutral,521,547,2026-03-13
+1274,Facebook,BigBasket,The live streaming feature is buttery smooth. 10/10 experience.,Positive,3698,654,2026-03-29
+1275,Twitter,Myntra,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,1455,32,2026-03-27
+1276,Instagram,Netflix,The product page says it will be delivered by Friday.,Neutral,3161,290,2026-03-07
+1277,Google Reviews,Netflix,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,3724,58,2026-03-12
+1278,Facebook,Samsung,Order tracking shows the package is in transit.,Neutral,3203,160,2026-03-04
+1279,Twitter,Samsung,Best pizza I've ever had. Ordered again the same evening.,Positive,1691,133,2026-03-28
+1280,Reddit,Amazon,Netflix keeps buffering even on high-speed internet. Very frustrating. #feedback,Negative,4945,588,2026-03-31
+1281,Reddit,Swiggy,The new update broke all my preferences. Terrible UX design.,Negative,1652,7,2026-03-05
+1282,Google Reviews,Flipkart,Checked my order status. It says out for delivery. #disappointed,Neutral,4307,336,2026-03-30
+1283,Reddit,BigBasket,Notification says my cashback will be credited in 2 days.,Neutral,320,754,2026-03-03
+1284,Facebook,Samsung,Food was absolutely stale. Had food poisoning after eating this.,Negative,1434,425,2026-03-08
+1285,Reddit,Amazon,Seamless checkout experience. Will recommend to all my friends.,Positive,4658,97,2026-03-13
+1286,Facebook,Myntra,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2391,682,2026-03-30
+1287,Reddit,Myntra,App update is smooth and the UI looks amazing now. #happy,Positive,993,377,2026-03-03
+1288,Reddit,Amazon,Super impressed with the quick refund. Will shop again. #feedback,Positive,2070,212,2026-03-17
+1289,Twitter,Uber Eats,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,3122,351,2026-03-24
+1290,Twitter,Zomato,Just renewed my Netflix subscription for another month. #happy,Neutral,2052,117,2026-03-23
+1291,Reddit,Uber Eats,Discount coupon worked perfectly. Got 40% off. Amazing deal.,Positive,3779,69,2026-03-03
+1292,Reddit,Amazon,The delivery partner called to confirm the address.,Neutral,3856,840,2026-03-09
+1293,Google Reviews,Netflix,Great sound quality on these earphones. Best buy of the year!,Positive,1451,301,2026-03-04
+1294,Twitter,Zomato,Checked the price comparison across multiple platforms.,Neutral,2238,157,2026-03-15
+1295,Twitter,Myntra,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,1770,452,2026-03-23
+1296,Facebook,Uber Eats,Had the best experience at this restaurant. Will definitely visit again! #disappointed,Positive,429,612,2026-03-01
+1297,Instagram,Apple,Had the best experience at this restaurant. Will definitely visit again!,Positive,1954,204,2026-03-03
+1298,Twitter,Apple,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,1574,696,2026-03-22
+1299,Instagram,Amazon,App update is smooth and the UI looks amazing now.,Positive,360,425,2026-03-17
+1300,Google Reviews,Flipkart,Super impressed with the quick refund. Will shop again. #feedback,Positive,1696,956,2026-03-18
+1301,Instagram,Flipkart,Placed my Zomato order. Waiting for delivery.,Neutral,867,365,2026-03-11
+1302,Facebook,Zomato,Seamless checkout experience. Will recommend to all my friends. #disappointed,Positive,3188,217,2026-03-15
+1303,Facebook,BigBasket,Flipkart customer support is completely useless. Never buying again.,Negative,3022,44,2026-03-03
+1304,Google Reviews,Uber Eats,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,834,729,2026-03-18
+1305,Twitter,BigBasket,Notification says my cashback will be credited in 2 days. #happy,Neutral,2657,646,2026-03-23
+1306,Instagram,Apple,This app is the biggest scam. Taking money without delivering service. #happy,Negative,3949,69,2026-03-11
+1307,Google Reviews,Flipkart,Amazon Prime delivery in just 1 day! Great experience as always.,Positive,4124,601,2026-03-23
+1308,Google Reviews,Netflix,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,2530,242,2026-03-24
+1309,Twitter,Zomato,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,1126,383,2026-03-16
+1310,Reddit,Flipkart,Three-day delivery turned into three weeks. No updates at all.,Negative,310,243,2026-03-30
+1311,Facebook,Apple,Just downloaded the latest update on my phone.,Neutral,324,533,2026-03-26
+1312,Instagram,Apple,Browsing through Flipkart for some deals.,Neutral,2807,248,2026-03-07
+1313,Instagram,Flipkart,Received a confirmation SMS for my booking.,Neutral,4981,893,2026-03-13
+1314,Reddit,Zomato,Order tracking shows the package is in transit.,Neutral,529,890,2026-03-16
+1315,Instagram,Flipkart,App update is smooth and the UI looks amazing now.,Positive,1028,93,2026-03-06
+1316,Google Reviews,Netflix,The delivery partner called to confirm the address.,Neutral,3491,742,2026-03-15
+1317,Instagram,Flipkart,The new update broke all my preferences. Terrible UX design.,Negative,3473,180,2026-03-20
+1318,Google Reviews,Uber Eats,Worst delivery experience ever. Package arrived torn and dirty. #feedback,Negative,1649,278,2026-03-28
+1319,Reddit,Samsung,Customer support put me on hold for a few minutes. #disappointed,Neutral,1374,482,2026-03-15
+1320,Reddit,Zomato,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,3124,437,2026-03-28
+1321,Google Reviews,Amazon,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,4528,744,2026-03-06
+1322,Facebook,Uber Eats,App crashes every time I try to checkout. Fix your bugs!,Negative,2320,384,2026-03-18
+1323,Instagram,Uber Eats,Customer support put me on hold for a few minutes. #disappointed,Neutral,1603,158,2026-03-30
+1324,Google Reviews,Apple,The live streaming feature is buttery smooth. 10/10 experience.,Positive,4025,414,2026-03-30
+1325,Facebook,Samsung,Browsing through Flipkart for some deals.,Neutral,4010,315,2026-03-21
+1326,Twitter,Samsung,Product quality exceeded my expectations. Highly recommended!,Positive,4633,166,2026-03-07
+1327,Facebook,Myntra,The app asked me to rate my recent experience.,Neutral,4002,650,2026-03-23
+1328,Reddit,Samsung,Packaging was terrible. Product was broken on arrival.,Negative,2021,248,2026-03-16
+1329,Twitter,Amazon,Swiggy support resolved my issue within minutes. Excellent service.,Positive,2140,619,2026-03-15
+1330,Google Reviews,BigBasket,The subscription plan is affordable and the content is top-notch.,Positive,1322,12,2026-03-04
+1331,Google Reviews,Netflix,The movie recommendation on Netflix was spot on. Loved it!,Positive,4247,931,2026-03-07
+1332,Facebook,Swiggy,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,4101,990,2026-03-18
+1333,Reddit,Netflix,Size chart is completely wrong. Returned the item immediately.,Negative,895,651,2026-03-19
+1334,Instagram,Samsung,The refund was not credited even after 15 days. Chasing support. #happy,Negative,2523,6,2026-03-06
+1335,Twitter,Samsung,The product page says it will be delivered by Friday.,Neutral,4300,426,2026-03-21
+1336,Instagram,Apple,Food was absolutely stale. Had food poisoning after eating this.,Negative,1526,720,2026-03-05
+1337,Google Reviews,Netflix,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,3691,580,2026-03-27
+1338,Twitter,Amazon,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,1571,265,2026-03-29
+1339,Google Reviews,Netflix,Received the Amazon package. Will open it later.,Neutral,1360,81,2026-03-10
+1340,Facebook,Netflix,"Ordered food at midnight, arrived hot and fresh. Zomato rocks!",Positive,2802,30,2026-03-19
+1341,Twitter,Zomato,The phone battery drains within 3 hours. Total waste of money.,Negative,500,272,2026-03-25
+1342,Instagram,Myntra,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,59,384,2026-03-20
+1343,Reddit,Apple,Order tracking shows the package is in transit. #feedback,Neutral,4951,439,2026-03-11
+1344,Instagram,Apple,Packaging was terrible. Product was broken on arrival. #feedback,Negative,3264,387,2026-03-20
+1345,Twitter,Zomato,Customer support was very helpful and patient. 5 stars! #feedback,Positive,3743,891,2026-03-23
+1346,Google Reviews,Netflix,Just renewed my Netflix subscription for another month.,Neutral,4346,286,2026-03-31
+1347,Google Reviews,Uber Eats,Worst delivery experience ever. Package arrived torn and dirty. #feedback,Negative,4218,423,2026-03-22
+1348,Facebook,Zomato,The live streaming feature is buttery smooth. 10/10 experience.,Positive,2950,894,2026-03-02
+1349,Google Reviews,Uber Eats,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,3278,756,2026-03-20
+1350,Reddit,Netflix,"Ordered food at midnight, arrived hot and fresh. Zomato rocks! #feedback",Positive,3152,300,2026-03-20
+1351,Google Reviews,Myntra,The live streaming feature is buttery smooth. 10/10 experience.,Positive,260,130,2026-03-16
+1352,Google Reviews,Uber Eats,The movie recommendation on Netflix was spot on. Loved it.,Positive,1376,917,2026-03-15
+1353,Google Reviews,Flipkart,Love the new features in the latest app update. So intuitive.,Positive,1993,216,2026-03-06
+1354,Twitter,Amazon,The movie recommendation on Netflix was spot on. Loved it! #disappointed,Positive,2674,924,2026-03-13
+1355,Facebook,Uber Eats,Received wrong item and now customer care is not picking up.,Negative,1008,681,2026-03-05
+1356,Facebook,Flipkart,Checked the price comparison across multiple platforms.,Neutral,4718,784,2026-03-30
+1357,Reddit,Myntra,App update is smooth and the UI looks amazing now. #feedback,Positive,3579,827,2026-03-08
+1358,Facebook,Netflix,Flipkart customer support is completely useless. Never buying again.,Negative,912,91,2026-03-11
+1359,Facebook,Amazon,The live streaming feature is buttery smooth. 10/10 experience.,Positive,2567,976,2026-03-13
+1360,Twitter,BigBasket,Scrolling through my order history from last month. #disappointed,Neutral,4387,194,2026-03-28
+1361,Facebook,Amazon,This app is the biggest scam. Taking money without delivering service.,Negative,4257,679,2026-03-20
+1362,Twitter,Myntra,Flipkart customer support is completely useless. Never buying again. #disappointed,Negative,3773,323,2026-03-05
+1363,Reddit,Amazon,Three-day delivery turned into three weeks. No updates at all. #happy,Negative,4927,290,2026-03-05
+1364,Google Reviews,Netflix,Swiggy support resolved my issue within minutes. Excellent service! #feedback,Positive,2240,868,2026-03-23
+1365,Instagram,Uber Eats,Scrolling through my order history from last month.,Neutral,2387,721,2026-03-31
+1366,Instagram,Flipkart,Size chart is completely wrong. Returned the item immediately. #disappointed,Negative,1843,717,2026-03-24
+1367,Reddit,Swiggy,Had the best experience at this restaurant. Will definitely visit again! #happy,Positive,1304,22,2026-03-18
+1368,Reddit,Apple,Placed my Zomato order. Waiting for delivery. #feedback,Neutral,3206,400,2026-03-03
+1369,Instagram,Myntra,The app is asking for a software update. #feedback,Neutral,3225,99,2026-03-05
+1370,Facebook,Uber Eats,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,1340,591,2026-03-05
+1371,Instagram,Flipkart,Just downloaded the latest update on my phone.,Neutral,1786,823,2026-03-24
+1372,Google Reviews,Netflix,Zomato order was 2 hours late and food arrived cold. Disgusting! #disappointed,Negative,1209,385,2026-03-31
+1373,Twitter,Apple,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,3881,183,2026-03-31
+1374,Facebook,BigBasket,Had the best experience at this restaurant. Will definitely visit again.,Positive,3553,993,2026-03-05
+1375,Twitter,Flipkart,Just renewed my Netflix subscription for another month.,Neutral,3249,500,2026-03-10
+1376,Twitter,Uber Eats,Seamless checkout experience. Will recommend to all my friends.,Positive,3130,281,2026-03-21
+1377,Twitter,Netflix,Just downloaded the latest update on my phone.,Neutral,676,124,2026-03-16
+1378,Google Reviews,BigBasket,Reading product reviews before making a decision.,Neutral,4690,491,2026-03-09
+1379,Reddit,Samsung,Packaging was eco-friendly and the product was intact. Great job! #happy,Positive,2444,585,2026-03-05
+1380,Google Reviews,Amazon,Packaging was eco-friendly and the product was intact. Great job!,Positive,3320,832,2026-03-23
+1381,Google Reviews,Myntra,Amazon Prime delivery in just 1 day. Great experience as always.,Positive,4002,65,2026-03-17
+1382,Twitter,Amazon,The help center page loaded with a list of FAQs.,Neutral,4907,711,2026-03-06
+1383,Twitter,Zomato,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,1055,588,2026-03-07
+1384,Facebook,Zomato,Great sound quality on these earphones. Best buy of the year.,Positive,693,127,2026-03-17
+1385,Instagram,Samsung,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,0,254,2026-03-10
+1386,Google Reviews,Uber Eats,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,1145,590,2026-03-16
+1387,Google Reviews,Myntra,Driver couldn't find my location despite sharing live location.,Negative,1719,704,2026-03-04
+1388,Instagram,Amazon,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2455,876,2026-03-27
+1389,Google Reviews,Flipkart,Amazon delivered a damaged product. Refund process is a nightmare.,Negative,4847,367,2026-03-09
+1390,Google Reviews,Swiggy,Best pizza I've ever had. Ordered again the same evening.,Positive,2135,390,2026-03-21
+1391,Twitter,Swiggy,Great sound quality on these earphones. Best buy of the year!,Positive,3484,962,2026-03-23
+1392,Facebook,Flipkart,The subscription plan is affordable and the content is top-notch.,Positive,3048,577,2026-03-22
+1393,Instagram,Apple,Reading product reviews before making a decision. #happy,Neutral,3552,388,2026-03-01
+1394,Twitter,Myntra,Worst delivery experience ever. Package arrived torn and dirty. #disappointed,Negative,901,700,2026-03-18
+1395,Twitter,Apple,Received the Amazon package. Will open it later. #disappointed,Neutral,2732,796,2026-03-09
+1396,Twitter,Netflix,The subscription plan is affordable and the content is top-notch. #happy,Positive,3089,992,2026-03-08
+1397,Instagram,Myntra,Size chart is completely wrong. Returned the item immediately.,Negative,2511,602,2026-03-27
+1398,Facebook,BigBasket,The product page says it will be delivered by Friday.,Neutral,2310,564,2026-03-09
+1399,Facebook,Samsung,Packaging was eco-friendly and the product was intact. Great job!,Positive,1480,353,2026-03-26
+1400,Google Reviews,Amazon,Checked the price comparison across multiple platforms.,Neutral,2122,9,2026-03-22
+1401,Instagram,Amazon,Reading product reviews before making a decision.,Neutral,3103,581,2026-03-24
+1402,Facebook,Flipkart,Product is fake. The quality is terrible compared to what was shown.,Negative,4986,428,2026-03-23
+1403,Facebook,Uber Eats,Received an email about a new product launch. #happy,Neutral,4114,293,2026-03-09
+1404,Twitter,Swiggy,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,3330,789,2026-03-11
+1405,Instagram,Netflix,The movie recommendation on Netflix was spot on. Loved it!,Positive,1352,589,2026-03-02
+1406,Reddit,Zomato,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,3473,693,2026-03-17
+1407,Google Reviews,Myntra,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,1021,415,2026-03-01
+1408,Reddit,Myntra,The live streaming feature is buttery smooth. 10/10 experience.,Positive,2826,250,2026-03-24
+1409,Reddit,Amazon,The app is asking for a software update.,Neutral,4288,925,2026-03-08
+1410,Instagram,Myntra,Seamless checkout experience. Will recommend to all my friends. #disappointed,Positive,2894,975,2026-03-02
+1411,Instagram,Apple,Swiggy app is showing estimated 35 minutes delivery time.,Neutral,927,346,2026-03-30
+1412,Facebook,Uber Eats,Worst delivery experience ever. Package arrived torn and dirty. #disappointed,Negative,2404,271,2026-03-07
+1413,Facebook,Myntra,Zomato delivery was super fast today! Loved the packaging 🎉,Positive,290,957,2026-03-15
+1414,Twitter,BigBasket,The product page says it will be delivered by Friday. #disappointed,Neutral,3771,336,2026-03-10
+1415,Facebook,Amazon,Worst movie recommendation algorithm. Shows irrelevant content.,Negative,3293,363,2026-03-01
+1416,Instagram,Netflix,Packaging was eco-friendly and the product was intact. Great job!,Positive,4334,526,2026-03-29
+1417,Reddit,Zomato,Really happy with my purchase. Exactly as described online.,Positive,1274,787,2026-03-22
+1418,Reddit,Apple,App crashes every time I try to checkout. Fix your bugs! #happy,Negative,2451,373,2026-03-14
+1419,Reddit,Uber Eats,Food was delicious and portions were generous. Worth every rupee.,Positive,1325,143,2026-03-12
+1420,Instagram,Netflix,The app asked me to rate my recent experience. #disappointed,Neutral,1552,291,2026-03-02
+1421,Facebook,Zomato,Discount coupon worked perfectly. Got 40% off. Amazing deal!,Positive,1313,682,2026-03-07
+1422,Reddit,Uber Eats,Customer support put me on hold for a few minutes.,Neutral,4506,507,2026-03-26
+1423,Google Reviews,Samsung,Best pizza I've ever had. Ordered again the same evening. #feedback,Positive,1076,112,2026-03-31
+1424,Instagram,Apple,Super impressed with the quick refund. Will shop again.,Positive,4096,13,2026-03-25
+1425,Facebook,Samsung,The phone battery drains within 3 hours. Total waste of money.,Negative,4891,755,2026-03-01
+1426,Facebook,Uber Eats,The app asked me to rate my recent experience.,Neutral,676,779,2026-03-14
+1427,Google Reviews,Amazon,Worst delivery experience ever. Package arrived torn and dirty.,Negative,2043,287,2026-03-25
+1428,Instagram,Samsung,Love the new features in the latest app update. So intuitive.,Positive,1625,485,2026-03-23
+1429,Google Reviews,Amazon,Super impressed with the quick refund. Will shop again.,Positive,1879,123,2026-03-05
+1430,Instagram,Amazon,Just renewed my Netflix subscription for another month. #disappointed,Neutral,3492,18,2026-03-20
+1431,Reddit,Samsung,Zomato order was 2 hours late and food arrived cold. Disgusting!,Negative,4300,313,2026-03-23
+1432,Reddit,Uber Eats,Swiggy cancelled my order without notice. Wasted my dinner plans. #happy,Negative,502,522,2026-03-14
+1433,Facebook,Apple,Had the best experience at this restaurant. Will definitely visit again!,Positive,2298,965,2026-03-12
+1434,Twitter,Amazon,Browsing through Flipkart for some deals. #happy,Neutral,334,0,2026-03-02
+1435,Reddit,Swiggy,Ordered a birthday cake and it arrived smashed. Ruined the party. #happy,Negative,4968,103,2026-03-14
+1436,Facebook,Apple,Food was delicious and portions were generous. Worth every rupee. #feedback,Positive,2493,114,2026-03-04
+1437,Facebook,Apple,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #happy,Positive,4824,541,2026-03-20
+1438,Facebook,Flipkart,Packaging was terrible. Product was broken on arrival.,Negative,4786,393,2026-03-03
+1439,Google Reviews,Netflix,Super impressed with the quick refund. Will shop again.,Positive,336,600,2026-03-31
+1440,Reddit,Netflix,The live streaming feature is buttery smooth. 10/10 experience.,Positive,613,964,2026-03-18
+1441,Reddit,Flipkart,Video quality drops every 5 minutes. Unwatchable experience.,Negative,4370,738,2026-03-05
+1442,Reddit,Myntra,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,2068,912,2026-03-29
+1443,Reddit,Netflix,Downloaded the receipt for my recent purchase. #feedback,Neutral,3572,69,2026-03-16
+1444,Google Reviews,Swiggy,Browsing through Flipkart for some deals.,Neutral,1056,296,2026-03-02
+1445,Instagram,Samsung,Notification says my cashback will be credited in 2 days.,Neutral,4055,701,2026-03-18
+1446,Reddit,Myntra,Reading product reviews before making a decision.,Neutral,3146,575,2026-03-25
+1447,Facebook,Flipkart,This app is the biggest scam. Taking money without delivering service.,Negative,1507,3,2026-03-06
+1448,Twitter,Myntra,Scrolling through my order history from last month.,Neutral,3730,515,2026-03-23
+1449,Instagram,Swiggy,The app is asking for a software update. #feedback,Neutral,2199,565,2026-03-04
+1450,Google Reviews,Flipkart,The customer care team was empathetic and resolved my issue fast.,Positive,2390,40,2026-03-21
+1451,Facebook,Zomato,The subscription plan is affordable and the content is top-notch.,Positive,2039,843,2026-03-07
+1452,Facebook,BigBasket,Checked the price comparison across multiple platforms.,Neutral,3023,332,2026-03-03
+1453,Instagram,Samsung,The delivery partner called to confirm the address.,Neutral,2415,332,2026-03-02
+1454,Facebook,Amazon,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,2097,994,2026-03-01
+1455,Reddit,Swiggy,Checked the price comparison across multiple platforms.,Neutral,4950,564,2026-03-07
+1456,Facebook,Flipkart,Just downloaded the latest update on my phone. #happy,Neutral,4764,644,2026-03-26
+1457,Instagram,Samsung,Placed my Zomato order. Waiting for delivery. #happy,Neutral,3019,151,2026-03-29
+1458,Instagram,Uber Eats,Customer support put me on hold for a few minutes. #disappointed,Neutral,1515,835,2026-03-28
+1459,Reddit,Amazon,Seamless checkout experience. Will recommend to all my friends.,Positive,2310,21,2026-03-10
+1460,Google Reviews,Flipkart,Great sound quality on these earphones. Best buy of the year! #happy,Positive,568,146,2026-03-03
+1461,Reddit,Netflix,Swiggy app is showing estimated 35 minutes delivery time. #happy,Neutral,4315,140,2026-03-24
+1462,Reddit,Zomato,Netflix's new series is absolutely mind-blowing. Binge-watched all night! #disappointed,Positive,901,846,2026-03-01
+1463,Twitter,Swiggy,The new iPhone camera quality is outstanding. Apple never disappoints.,Positive,1168,961,2026-03-21
+1464,Google Reviews,Apple,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,696,207,2026-03-05
+1465,Facebook,Apple,Customer support put me on hold for a few minutes.,Neutral,3923,158,2026-03-08
+1466,Google Reviews,Netflix,Customer support was very helpful and patient. 5 stars.,Positive,173,844,2026-03-02
+1467,Google Reviews,Samsung,Super impressed with the quick refund. Will shop again.,Positive,1161,1,2026-03-30
+1468,Reddit,Samsung,Flipkart customer support is completely useless. Never buying again.,Negative,1207,361,2026-03-21
+1469,Reddit,Netflix,Food was absolutely stale. Had food poisoning after eating this.,Negative,4028,173,2026-03-04
+1470,Facebook,Netflix,Flipkart customer support is completely useless. Never buying again. #disappointed,Negative,2733,121,2026-03-12
+1471,Instagram,Amazon,"Ordered food at midnight, arrived hot and fresh. Zomato rocks.",Positive,3511,543,2026-03-11
+1472,Facebook,BigBasket,Food was delicious and portions were generous. Worth every rupee.,Positive,2351,356,2026-03-29
+1473,Facebook,Swiggy,Super impressed with the quick refund. Will shop again. #feedback,Positive,625,807,2026-03-01
+1474,Instagram,Samsung,Really happy with my purchase. Exactly as described online. #happy,Positive,3659,738,2026-03-26
+1475,Google Reviews,Samsung,Customer support put me on hold for a few minutes.,Neutral,2281,148,2026-03-03
+1476,Reddit,Apple,Ordered a birthday cake and it arrived smashed. Ruined the party.,Negative,2615,506,2026-03-14
+1477,Facebook,Amazon,Customer support put me on hold for a few minutes.,Neutral,2014,392,2026-03-14
+1478,Google Reviews,Uber Eats,The delivery partner called to confirm the address.,Neutral,4362,549,2026-03-27
+1479,Google Reviews,Samsung,Swiggy cancelled my order without notice. Wasted my dinner plans.,Negative,4316,591,2026-03-25
+1480,Facebook,Zomato,Flipkart customer support is completely useless. Never buying again.,Negative,1665,871,2026-03-01
+1481,Twitter,Zomato,Chatbot is completely useless and never connects to a human agent.,Negative,2861,369,2026-03-28
+1482,Instagram,Myntra,Discount coupon worked perfectly. Got 40% off. Amazing deal! #feedback,Positive,3449,248,2026-03-07
+1483,Instagram,Netflix,Flipkart customer support is completely useless. Never buying again.,Negative,1172,386,2026-03-24
+1484,Twitter,Netflix,Flipkart sale saved me so much money. Totally worth it!,Positive,4764,75,2026-03-16
+1485,Facebook,Amazon,Great sound quality on these earphones. Best buy of the year!,Positive,647,250,2026-03-03
+1486,Instagram,Uber Eats,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,1147,766,2026-03-17
+1487,Facebook,Uber Eats,Prices are misleading. Hidden charges at checkout are ridiculous.,Negative,108,293,2026-03-04
+1488,Twitter,BigBasket,Really happy with my purchase. Exactly as described online.,Positive,1421,515,2026-03-06
+1489,Reddit,Myntra,Netflix's new series is absolutely mind-blowing. Binge-watched all night!,Positive,2113,941,2026-03-19
+1490,Instagram,Samsung,Saw an advertisement for a new show on Netflix.,Neutral,1284,278,2026-03-03
+1491,Instagram,Samsung,Order tracking shows the package is in transit.,Neutral,458,224,2026-03-13
+1492,Reddit,Uber Eats,Food was delicious and portions were generous. Worth every rupee.,Positive,2565,668,2026-03-21
+1493,Twitter,Apple,Just renewed my Netflix subscription for another month.,Neutral,3475,199,2026-03-09
+1494,Facebook,BigBasket,Super impressed with the quick refund. Will shop again.,Positive,2748,28,2026-03-08
+1495,Twitter,Netflix,Food was absolutely stale. Had food poisoning after eating this.,Negative,1735,611,2026-03-01
+1496,Instagram,Zomato,The new update broke all my preferences. Terrible UX design.,Negative,1968,275,2026-03-03
+1497,Reddit,Zomato,Notification says my cashback will be credited in 2 days.,Neutral,393,322,2026-03-03
+1498,Facebook,Samsung,The new update broke all my preferences. Terrible UX design. #disappointed,Negative,4097,199,2026-03-11
+1499,Twitter,Apple,Placed my Zomato order. Waiting for delivery.,Neutral,3336,918,2026-03-24
+1500,Instagram,Zomato,Saw an advertisement for a new show on Netflix.,Neutral,4810,815,2026-03-13
